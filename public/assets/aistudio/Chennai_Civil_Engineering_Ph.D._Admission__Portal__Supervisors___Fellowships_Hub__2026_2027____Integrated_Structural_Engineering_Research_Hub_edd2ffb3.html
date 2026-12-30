@@ -1,0 +1,3532 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chennai Civil Engineering Ph.D. Admission, Portal, Supervisors &amp; Fellowships Hub (2026–2027) — Integrated Structural Engineering Research Hub</title>
+  <style>
+    /* =========================================================================
+       1. DESIGN TOKENS & BASE RESET (100% Self-Contained — Zero External CDNs)
+       ========================================================================= */
+    :root {
+      --bg-canvas: #f1f5f9;
+      --white: #ffffff;
+      --navy-950: #091124;
+      --navy-900: #0f172a;
+      --navy-800: #1e293b;
+      --blue-900: #1e3a8a;
+      --blue-700: #1d4ed8;
+      --blue-100: #dbeafe;
+      --blue-50: #eff6ff;
+
+      --indigo-900: #312e81;
+      --indigo-700: #4338ca;
+      --indigo-600: #4f46e5;
+      --indigo-100: #e0e7ff;
+      --indigo-50: #eef2ff;
+
+      --emerald-800: #065f46;
+      --emerald-700: #047857;
+      --emerald-600: #059669;
+      --emerald-100: #d1fae5;
+      --emerald-50: #ecfdf5;
+
+      --amber-900: #78350f;
+      --amber-800: #92400e;
+      --amber-600: #d97706;
+      --amber-100: #fef3c7;
+      --amber-50: #fffbeb;
+
+      --rose-700: #be123c;
+      --slate-900: #0f172a;
+      --slate-800: #1e293b;
+      --slate-700: #334155;
+      --slate-600: #475569;
+      --slate-500: #64748b;
+      --slate-400: #94a3b8;
+      --slate-300: #cbd5e1;
+      --slate-200: #e2e8f0;
+      --slate-100: #f1f5f9;
+      --slate-50: #f8fafc;
+
+      --radius-sm: 8px;
+      --radius-md: 12px;
+      --radius-lg: 16px;
+      --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.08), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-md: 0 8px 20px rgba(15, 23, 42, 0.08), 0 2px 6px rgba(15, 23, 42, 0.04);
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
+      --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      background-color: var(--bg-canvas);
+      color: var(--slate-900);
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button, input, select {
+      font-family: inherit;
+    }
+
+    button:focus-visible,
+    a:focus-visible,
+    input:focus-visible,
+    select:focus-visible {
+      outline: 2px solid var(--indigo-600);
+      outline-offset: 2px;
+    }
+
+    .container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 16px;
+    }
+
+    /* =========================================================================
+       2. HERO HEADER & 5-CARD KPI STRIP
+       ========================================================================= */
+    .hero {
+      background: linear-gradient(135deg, var(--navy-900) 0%, var(--blue-900) 100%);
+      color: var(--white);
+      padding: 26px 0 30px;
+      border-bottom: 4px solid var(--indigo-600);
+    }
+
+    .hero-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(79, 70, 229, 0.28);
+      border: 1px solid rgba(165, 180, 252, 0.45);
+      color: #e0e7ff;
+      padding: 5px 12px;
+      border-radius: 999px;
+      font-size: 11.5px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .hero-nav-btn {
+      background: rgba(255, 255, 255, 0.12);
+      color: var(--white);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      padding: 6px 11px;
+      border-radius: var(--radius-sm);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: background 0.15s ease;
+    }
+
+    .hero-nav-btn:hover {
+      background: rgba(255, 255, 255, 0.24);
+    }
+
+    .hero h1 {
+      margin: 0 0 8px;
+      font-size: clamp(21px, 2.8vw, 31px);
+      font-weight: 800;
+      line-height: 1.2;
+      letter-spacing: -0.02em;
+    }
+
+    .hero-sub {
+      margin: 0 0 18px;
+      font-size: 13.5px;
+      color: #dbeafe;
+      max-width: 920px;
+    }
+
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: repeat(5, minmax(0, 1fr));
+      gap: 11px;
+    }
+
+    .kpi-card {
+      background: rgba(15, 23, 42, 0.52);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--radius-md);
+      padding: 12px 13px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      text-align: left;
+      color: var(--white);
+    }
+
+    .kpi-card.clickable {
+      cursor: pointer;
+      transition: background 0.15s ease, border-color 0.15s ease;
+    }
+
+    .kpi-card.clickable:hover {
+      background: rgba(79, 70, 229, 0.35);
+      border-color: rgba(165, 180, 252, 0.6);
+    }
+
+    .kpi-icon {
+      width: 36px;
+      height: 36px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+
+    .kpi-icon.blue { background: rgba(59, 130, 246, 0.24); color: #93c5fd; }
+    .kpi-icon.indigo { background: rgba(99, 102, 241, 0.28); color: #c7d2fe; }
+    .kpi-icon.emerald { background: rgba(16, 185, 129, 0.24); color: #6ee7b7; }
+    .kpi-icon.amber { background: rgba(245, 158, 11, 0.24); color: #fcd34d; }
+
+    .kpi-val {
+      font-size: 19px;
+      font-weight: 800;
+      line-height: 1.15;
+    }
+
+    .kpi-label {
+      font-size: 11px;
+      color: #cbd5e1;
+      margin-top: 2px;
+    }
+
+    /* =========================================================================
+       3. CENTRALIZED AUTHORITY & PORTALS BANNER
+       ========================================================================= */
+    main {
+      padding: 22px 0 50px;
+    }
+
+    .section-gap {
+      margin-bottom: 24px;
+    }
+
+    .authority-banner {
+      background: linear-gradient(135deg, var(--indigo-900) 0%, #1e3a8a 65%, var(--navy-900) 100%);
+      color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 18px 20px;
+      box-shadow: var(--shadow-md);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+
+    .authority-info {
+      flex: 1 1 380px;
+    }
+
+    .authority-pill {
+      display: inline-block;
+      background: rgba(224, 231, 255, 0.16);
+      border: 1px solid rgba(199, 210, 254, 0.4);
+      color: #e0e7ff;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      padding: 3px 9px;
+      border-radius: 6px;
+      margin-bottom: 7px;
+    }
+
+    .authority-info h2 {
+      margin: 0 0 5px;
+      font-size: 18px;
+      font-weight: 800;
+    }
+
+    .authority-info p {
+      margin: 0;
+      font-size: 13px;
+      color: #dbeafe;
+    }
+
+    .authority-links {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(220px, 1fr));
+      gap: 8px;
+      flex: 1 1 460px;
+    }
+
+    .auth-link-item {
+      background: rgba(15, 23, 42, 0.42);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+
+    .auth-link-meta {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .auth-link-title {
+      font-size: 11.5px;
+      font-weight: 700;
+      color: var(--white);
+    }
+
+    .auth-link-url {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: #bfdbfe;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    /* =========================================================================
+       4. BUTTONS, BADGES & COMMON CONTROLS
+       ========================================================================= */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      padding: 8px 12px;
+      border-radius: var(--radius-sm);
+      font-size: 12.5px;
+      font-weight: 700;
+      border: 1px solid transparent;
+      cursor: pointer;
+      transition: all 0.15s ease;
+      white-space: nowrap;
+    }
+
+    .btn-sm {
+      padding: 5px 9px;
+      font-size: 11.5px;
+    }
+
+    .btn-indigo {
+      background: var(--indigo-600);
+      color: var(--white);
+    }
+
+    .btn-indigo:hover {
+      background: var(--indigo-700);
+    }
+
+    .btn-navy {
+      background: var(--navy-900);
+      color: var(--white);
+    }
+
+    .btn-navy:hover {
+      background: var(--navy-800);
+    }
+
+    .btn-emerald {
+      background: var(--emerald-600);
+      color: var(--white);
+    }
+
+    .btn-emerald:hover {
+      background: var(--emerald-700);
+    }
+
+    .btn-light {
+      background: var(--white);
+      color: var(--navy-900);
+      border-color: var(--slate-200);
+    }
+
+    .btn-light:hover {
+      background: var(--slate-100);
+    }
+
+    .btn-ghost-dark {
+      background: rgba(255, 255, 255, 0.15);
+      color: var(--white);
+      border-color: rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-ghost-dark:hover {
+      background: rgba(255, 255, 255, 0.28);
+    }
+
+    .btn-outline {
+      background: var(--white);
+      color: var(--slate-700);
+      border-color: var(--slate-300);
+    }
+
+    .btn-outline:hover {
+      background: var(--slate-100);
+      color: var(--slate-900);
+    }
+
+    .btn:disabled {
+      opacity: 0.45;
+      cursor: not-allowed;
+    }
+
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 9px;
+      border-radius: 999px;
+      font-size: 11px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .badge-national { background: var(--emerald-100); color: var(--emerald-800); }
+    .badge-aucfr { background: var(--indigo-100); color: var(--indigo-700); }
+    .badge-deemed { background: var(--blue-100); color: var(--blue-700); }
+    .badge-amber { background: var(--amber-100); color: var(--amber-800); }
+
+    /* =========================================================================
+       5. SEARCH, FILTER BAR & 11 COLLEGE DIRECTORY CARDS
+       ========================================================================= */
+    .filter-panel {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 16px 18px;
+      box-shadow: var(--shadow-sm);
+    }
+
+    .search-row {
+      display: grid;
+      grid-template-columns: 1.5fr minmax(210px, 260px) auto auto;
+      gap: 10px;
+      margin-bottom: 12px;
+    }
+
+    .input-wrap {
+      position: relative;
+      display: flex;
+      align-items: center;
+    }
+
+    .input-icon {
+      position: absolute;
+      left: 11px;
+      color: var(--slate-400);
+      pointer-events: none;
+      display: flex;
+    }
+
+    .text-input, .select-input {
+      width: 100%;
+      padding: 9px 12px;
+      border: 1px solid var(--slate-300);
+      border-radius: var(--radius-sm);
+      font-size: 13px;
+      color: var(--slate-900);
+      background: var(--white);
+    }
+
+    .text-input.with-icon {
+      padding-left: 34px;
+    }
+
+    .pills-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .pill-group {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+    }
+
+    .filter-pill {
+      padding: 6px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--slate-300);
+      background: var(--slate-50);
+      color: var(--slate-700);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .filter-pill:hover {
+      background: var(--indigo-50);
+      border-color: var(--indigo-600);
+      color: var(--indigo-700);
+    }
+
+    .filter-pill.active {
+      background: var(--navy-900);
+      border-color: var(--navy-900);
+      color: var(--white);
+    }
+
+    .result-meta {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--slate-600);
+    }
+
+    /* Cards Grid */
+    .cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-top: 16px;
+    }
+
+    .cards-grid.collapsed {
+      display: none;
+    }
+
+    .college-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 11px;
+      transition: box-shadow 0.2s ease, border-color 0.2s ease;
+    }
+
+    .college-card:hover {
+      box-shadow: var(--shadow-md);
+      border-color: var(--slate-300);
+    }
+
+    .card-head {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 10px;
+    }
+
+    .card-title {
+      margin: 0 0 3px;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.25;
+    }
+
+    .card-loc {
+      font-size: 12px;
+      color: var(--slate-600);
+    }
+
+    .card-mini-stats {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .mini-stat {
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-sm);
+      padding: 6px 8px;
+      text-align: center;
+    }
+
+    .mini-stat.indigo {
+      background: var(--indigo-50);
+      border-color: #c7d2fe;
+    }
+
+    .mini-stat-val {
+      font-size: 15px;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.15;
+    }
+
+    .mini-stat.indigo .mini-stat-val {
+      color: var(--indigo-700);
+    }
+
+    .mini-stat-lbl {
+      font-size: 10px;
+      font-weight: 700;
+      text-transform: uppercase;
+      color: var(--slate-500);
+    }
+
+    .fellowship-strip {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .f-box {
+      border-radius: var(--radius-sm);
+      padding: 8px 10px;
+      font-size: 11.5px;
+      line-height: 1.38;
+    }
+
+    .f-box-exam {
+      background: var(--emerald-50);
+      border: 1px solid #a7f3d0;
+      color: var(--emerald-800);
+    }
+
+    .f-box-nonexam {
+      background: var(--amber-50);
+      border: 1px solid #fde68a;
+      color: var(--amber-900);
+    }
+
+    .f-box-label {
+      font-size: 10px;
+      font-weight: 800;
+      text-transform: uppercase;
+      margin-bottom: 2px;
+    }
+
+    .portal-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .portal-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-sm);
+      padding: 6px 9px;
+    }
+
+    .portal-meta {
+      min-width: 0;
+      flex: 1;
+    }
+
+    .portal-lbl {
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--navy-900);
+    }
+
+    .portal-url {
+      font-family: var(--font-mono);
+      font-size: 10.5px;
+      color: var(--blue-700);
+      overflow: hidden;
+      text-overflow: ellipsis;
+      white-space: nowrap;
+    }
+
+    .card-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: auto;
+    }
+
+    .quick-drawer {
+      display: none;
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-sm);
+      padding: 10px 12px;
+      font-size: 12px;
+    }
+
+    .quick-drawer.open {
+      display: block;
+    }
+
+    /* =========================================================================
+       6. MAIN 5-TAB DEEP-DIVE WORKSPACE
+       ========================================================================= */
+    .workspace {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-lg);
+      box-shadow: var(--shadow-md);
+      overflow: hidden;
+    }
+
+    .workspace-header {
+      background: var(--navy-900);
+      color: var(--white);
+      padding: 18px 22px;
+    }
+
+    .workspace-header h2 {
+      margin: 0 0 4px;
+      font-size: 19px;
+      font-weight: 800;
+    }
+
+    .workspace-header p {
+      margin: 0;
+      font-size: 13px;
+      color: #cbd5e1;
+    }
+
+    .main-tabs-bar {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      background: var(--slate-100);
+      border-bottom: 1px solid var(--slate-200);
+      padding: 10px 18px 0;
+    }
+
+    .main-tab-btn {
+      padding: 10px 14px;
+      border: 1px solid transparent;
+      border-bottom: none;
+      border-radius: 10px 10px 0 0;
+      background: transparent;
+      color: var(--slate-600);
+      font-size: 13px;
+      font-weight: 700;
+      cursor: pointer;
+      margin-bottom: -1px;
+      transition: all 0.15s ease;
+    }
+
+    .main-tab-btn:hover {
+      color: var(--navy-900);
+      background: rgba(255, 255, 255, 0.65);
+    }
+
+    .main-tab-btn.active {
+      background: var(--white);
+      color: var(--indigo-700);
+      border-color: var(--slate-200);
+    }
+
+    .tab-panel {
+      display: none;
+      padding: 20px;
+    }
+
+    .tab-panel.active {
+      display: block;
+    }
+
+    /* =========================================================================
+       7. TAB 1: INTEGRATED STRUCTURAL RESEARCH HUB (COLLEGE & STAFF-WISE)
+       ========================================================================= */
+    .sub-bar-label {
+      font-size: 11px;
+      font-weight: 800;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+      color: var(--slate-500);
+      margin-bottom: 7px;
+    }
+
+    .college-tabs-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-bottom: 14px;
+      border-bottom: 1px solid var(--slate-200);
+      margin-bottom: 14px;
+    }
+
+    .college-tab-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 11px;
+      border-radius: var(--radius-sm);
+      border: 1px solid var(--slate-300);
+      background: var(--slate-50);
+      color: var(--slate-700);
+      font-size: 12px;
+      font-weight: 700;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .college-tab-btn:hover {
+      border-color: var(--indigo-600);
+      color: var(--indigo-700);
+      background: var(--indigo-50);
+    }
+
+    .college-tab-btn.active {
+      background: var(--indigo-600);
+      border-color: var(--indigo-600);
+      color: var(--white);
+    }
+
+    .tab-count-chip {
+      background: rgba(15, 23, 42, 0.1);
+      padding: 1px 6px;
+      border-radius: 999px;
+      font-size: 10.5px;
+      font-weight: 800;
+    }
+
+    .college-tab-btn.active .tab-count-chip {
+      background: rgba(255, 255, 255, 0.24);
+      color: var(--white);
+    }
+
+    /* Selected College Matched Overview Strip */
+    .college-overview-strip {
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-left: 4px solid var(--indigo-600);
+      border-radius: var(--radius-md);
+      padding: 14px 16px;
+      margin-bottom: 16px;
+    }
+
+    .overview-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 12px;
+    }
+
+    .overview-kpis {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .ov-kpi {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-sm);
+      padding: 6px 10px;
+      font-size: 12px;
+    }
+
+    .ov-kpi strong {
+      color: var(--indigo-700);
+      font-size: 14px;
+    }
+
+    /* Other Civil Streams (Headcount Only) Strip */
+    .other-streams-box {
+      margin-top: 12px;
+      padding-top: 12px;
+      border-top: 1px dashed var(--slate-300);
+    }
+
+    .stream-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-top: 6px;
+    }
+
+    .stream-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 10px;
+      border-radius: 999px;
+      border: 1px solid #fcd34d;
+      background: var(--amber-50);
+      color: var(--amber-900);
+      font-size: 11.5px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .stream-pill:hover, .stream-pill.active {
+      background: var(--amber-600);
+      border-color: var(--amber-600);
+      color: var(--white);
+    }
+
+    .stream-headcount-drawer {
+      margin-top: 10px;
+      background: var(--white);
+      border: 1px solid #fcd34d;
+      border-radius: var(--radius-sm);
+      padding: 12px 14px;
+    }
+
+    /* Staff-wise Selector Bar */
+    .staff-tabs-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 16px;
+    }
+
+    .staff-pill-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 7px 11px;
+      border-radius: 999px;
+      border: 1px solid var(--slate-300);
+      background: var(--white);
+      color: var(--slate-700);
+      font-size: 12px;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+
+    .staff-pill-btn:hover {
+      border-color: var(--indigo-600);
+      color: var(--indigo-700);
+    }
+
+    .staff-pill-btn.active {
+      background: var(--navy-900);
+      border-color: var(--navy-900);
+      color: var(--white);
+    }
+
+    /* Staff Grid (All Staff View) */
+    .staff-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .staff-guide-card {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 15px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .ratio-track {
+      height: 7px;
+      background: var(--slate-200);
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .ratio-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--indigo-600), var(--emerald-600));
+      border-radius: 999px;
+    }
+
+    /* Individual Staff 2-Column Research Dossier */
+    .dossier-grid {
+      display: grid;
+      grid-template-columns: 360px 1fr;
+      gap: 18px;
+      align-items: start;
+    }
+
+    .dossier-left {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    .dossier-box {
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 15px;
+    }
+
+    .dossier-right {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 18px;
+    }
+
+    .seq-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-sm);
+      padding: 9px 11px;
+      margin-bottom: 14px;
+    }
+
+    .abstract-card {
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 16px;
+    }
+
+    .abs-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      margin-bottom: 9px;
+    }
+
+    .abs-step {
+      background: var(--navy-900);
+      color: var(--white);
+      padding: 2px 9px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .abs-year {
+      background: var(--amber-100);
+      color: var(--amber-800);
+      padding: 2px 9px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 800;
+    }
+
+    .abs-journal {
+      background: var(--emerald-100);
+      color: var(--emerald-800);
+      padding: 2px 9px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    .abs-title {
+      margin: 0 0 12px;
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--navy-900);
+      line-height: 1.35;
+    }
+
+    .abs-part {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-left: 4px solid var(--indigo-600);
+      border-radius: 0 6px 6px 0;
+      padding: 9px 11px;
+      margin-bottom: 8px;
+      font-size: 12.5px;
+    }
+
+    .abs-part.method { border-left-color: var(--amber-600); }
+    .abs-part.outcome { border-left-color: var(--emerald-600); }
+
+    .abs-part-lbl {
+      font-size: 10.5px;
+      font-weight: 800;
+      text-transform: uppercase;
+      color: var(--slate-500);
+      margin-bottom: 2px;
+    }
+
+    .timeline-stack {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      border-left: 3px solid #c7d2fe;
+      padding-left: 14px;
+      margin-left: 4px;
+    }
+
+    /* =========================================================================
+       8. CHARTS, TABLES, ESTIMATOR & CHECKLIST
+       ========================================================================= */
+    .charts-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 16px;
+      margin-bottom: 20px;
+    }
+
+    .panel-box {
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 18px;
+    }
+
+    .bar-chart {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    .bar-row-head {
+      display: flex;
+      justify-content: space-between;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--slate-800);
+      margin-bottom: 3px;
+    }
+
+    .bar-track {
+      height: 9px;
+      background: var(--slate-200);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 3px;
+    }
+
+    .bar-fill-indigo { height: 100%; background: var(--indigo-600); border-radius: 999px; }
+    .bar-fill-emerald { height: 100%; background: var(--emerald-600); border-radius: 999px; }
+    .bar-fill-amber { height: 100%; background: var(--amber-600); border-radius: 999px; }
+
+    .table-wrap {
+      width: 100%;
+      overflow-x: auto;
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      margin-bottom: 18px;
+      background: var(--white);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 12.5px;
+      text-align: left;
+      min-width: 650px;
+    }
+
+    thead th {
+      background: var(--navy-900);
+      color: var(--white);
+      padding: 10px 12px;
+      font-weight: 700;
+      font-size: 11.5px;
+    }
+
+    tbody td {
+      padding: 9px 12px;
+      border-top: 1px solid var(--slate-200);
+      vertical-align: top;
+    }
+
+    tbody tr:nth-child(even) {
+      background: var(--slate-50);
+    }
+
+    tbody tr.clickable-row {
+      cursor: pointer;
+    }
+
+    tbody tr.clickable-row:hover {
+      background: var(--indigo-50);
+    }
+
+    .col-hidden { display: none; }
+
+    .estimator-box {
+      background: linear-gradient(135deg, #ecfdf5 0%, #eef2ff 100%);
+      border: 1px solid #a7f3d0;
+      border-radius: var(--radius-md);
+      padding: 16px;
+      margin-bottom: 20px;
+    }
+
+    .estimator-controls {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 12px;
+      margin: 10px 0 14px;
+    }
+
+    .estimator-output {
+      background: var(--white);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-sm);
+      padding: 14px;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 12px;
+    }
+
+    .est-val {
+      font-size: 19px;
+      font-weight: 800;
+      color: var(--emerald-700);
+    }
+
+    .est-val.neg { color: var(--rose-700); }
+    .est-val.neu { color: var(--navy-900); }
+
+    .three-col-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+      margin-bottom: 20px;
+    }
+
+    .workflow-card {
+      background: var(--slate-50);
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-md);
+      padding: 14px;
+    }
+
+    .workflow-card h3 {
+      margin: 0 0 8px;
+      font-size: 14.5px;
+      font-weight: 800;
+      color: var(--navy-900);
+    }
+
+    .workflow-card ol {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 12.5px;
+      color: var(--slate-700);
+    }
+
+    .workflow-card li { margin-bottom: 6px; }
+
+    .checklist-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .check-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 9px;
+      padding: 10px 12px;
+      border: 1px solid var(--slate-200);
+      border-radius: var(--radius-sm);
+      background: var(--white);
+      font-size: 12.5px;
+      cursor: pointer;
+    }
+
+    .check-item.checked {
+      background: var(--emerald-50);
+      border-color: #a7f3d0;
+      color: var(--emerald-800);
+      text-decoration: line-through;
+    }
+
+    .check-item input {
+      margin-top: 2px;
+      width: 16px;
+      height: 16px;
+      accent-color: var(--emerald-600);
+    }
+
+    .progress-track {
+      width: 100%;
+      height: 10px;
+      background: var(--slate-200);
+      border-radius: 999px;
+      overflow: hidden;
+      margin-bottom: 12px;
+    }
+
+    .progress-fill {
+      height: 100%;
+      background: var(--emerald-600);
+      width: 0%;
+      transition: width 0.25s ease;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      background: var(--navy-900);
+      color: var(--white);
+      padding: 11px 15px;
+      border-radius: var(--radius-sm);
+      border-left: 4px solid var(--emerald-600);
+      box-shadow: 0 10px 25px rgba(15, 23, 42, 0.25);
+      font-size: 12.5px;
+      font-weight: 600;
+      max-width: 360px;
+      opacity: 0;
+      transform: translateY(10px);
+      pointer-events: none;
+      transition: all 0.2s ease;
+      z-index: 9999;
+    }
+
+    .toast.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    footer {
+      text-align: center;
+      padding: 18px 16px 34px;
+      font-size: 12px;
+      color: var(--slate-500);
+    }
+
+    /* =========================================================================
+       9. RESPONSIVE BREAKPOINTS
+       ========================================================================= */
+    @media (max-width: 1080px) {
+      .kpi-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .dossier-grid { grid-template-columns: 1fr; }
+      .authority-links { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 900px) {
+      .cards-grid, .staff-cards-grid, .charts-grid, .three-col-grid, .checklist-grid {
+        grid-template-columns: 1fr;
+      }
+      .search-row { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 560px) {
+      .kpi-grid, .fellowship-strip { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- =========================================================================
+       1. HEADER & LIVE KPI STRIP
+       ========================================================================= -->
+  <header class="hero">
+    <div class="container">
+      <div class="hero-top">
+        <span class="hero-badge">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M2 20h20M4 20V8l8-4 8 4v12M9 20v-6h6v6"/></svg>
+          Integrated with Chennai Structural Engineering Ph.D. Research Hub — College-wise &amp; Staff-wise Statistical Report + Sequential Abstracts
+        </span>
+        <nav class="hero-nav" aria-label="Quick section jump">
+          <button type="button" class="hero-nav-btn" data-jump="directory-section">11 Colleges</button>
+          <button type="button" class="hero-nav-btn" data-jump-tab="tab-structural">Structural Hub</button>
+          <button type="button" class="hero-nav-btn" data-jump-tab="tab-stats">Analytics</button>
+          <button type="button" class="hero-nav-btn" data-jump-tab="tab-fellowships">Fellowships</button>
+          <button type="button" class="hero-nav-btn" data-jump-tab="tab-workflow">Checklist</button>
+        </nav>
+      </div>
+
+      <h1>Chennai Civil Engineering Ph.D. Admission, Portal, Supervisors &amp; Fellowships Hub (2026–2027)</h1>
+      <p class="hero-sub">
+        Unified, zero-CDN doctoral research platform matching all 11 Chennai institutions with college-wise &amp; staff-wise Structural Engineering research profiles, sequential paper abstracts, Exam vs. Non-Exam stipends, and headcount-only tracking for other Civil streams.
+      </p>
+
+      <div class="kpi-grid">
+        <div class="kpi-card">
+          <div class="kpi-icon blue">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 21h18M5 21V7l8-4v18M19 21V11l-6-4"/></svg>
+          </div>
+          <div>
+            <div id="kpiInstitutes" class="kpi-val">11</div>
+            <div class="kpi-label">Verified Chennai Institutes</div>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon indigo">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+          </div>
+          <div>
+            <div id="kpiGuides" class="kpi-val">37</div>
+            <div class="kpi-label">Structural Ph.D. Guides</div>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon blue">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+          </div>
+          <div>
+            <div id="kpiPapers" class="kpi-val">0</div>
+            <div class="kpi-label">Total Structural Papers</div>
+          </div>
+        </div>
+        <div class="kpi-card">
+          <div class="kpi-icon emerald">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+          </div>
+          <div>
+            <div id="kpiJournals" class="kpi-val">0</div>
+            <div class="kpi-label">Indexed Journals (SCI/Scopus)</div>
+          </div>
+        </div>
+        <button type="button" class="kpi-card clickable" data-jump-other-matrix="true">
+          <div class="kpi-icon amber">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/></svg>
+          </div>
+          <div>
+            <div id="kpiOtherStreams" class="kpi-val">0</div>
+            <div class="kpi-label">Other Civil Streams (Count Only &rarr;)</div>
+          </div>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- =========================================================================
+         2. CENTRALIZED AUTHORITY & PORTALS BANNER
+         ========================================================================= -->
+    <section class="authority-banner section-gap" aria-label="Centralized Portals">
+      <div class="authority-info">
+        <span class="authority-pill">Centralized &amp; National Ph.D. Portals</span>
+        <h2>Anna University CFR, IIT Madras &amp; AcSIR (CSIR-SERC)</h2>
+        <p>
+          <strong>CEG, SSN, and Easwari</strong> apply centrally through <strong>Anna University CFR</strong> (obtain supervisor &amp; HOD consent 3–5 days before closure). <strong>IIT Madras</strong>, <strong>CSIR-SERC (AcSIR)</strong>, and the <strong>6 Deemed/Private Universities</strong> use independent portals.
+        </p>
+      </div>
+      <div class="authority-links">
+        <div class="auth-link-item">
+          <div class="auth-link-meta">
+            <div class="auth-link-title">Anna Univ. CFR Main Portal</div>
+            <div class="auth-link-url">https://cfr.annauniv.edu/</div>
+          </div>
+          <a href="https://cfr.annauniv.edu/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-light">Open</a>
+          <button type="button" class="btn btn-sm btn-ghost-dark" data-copy="https://cfr.annauniv.edu/" data-copy-label="AU CFR URL">Copy</button>
+        </div>
+        <div class="auth-link-item">
+          <div class="auth-link-meta">
+            <div class="auth-link-title">AU Civil Supervisor Directory</div>
+            <div class="auth-link-url">https://cfr.annauniv.edu/research/academics/supervisor-list.php?type=civil</div>
+          </div>
+          <a href="https://cfr.annauniv.edu/research/academics/supervisor-list.php?type=civil" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-light">Open</a>
+          <button type="button" class="btn btn-sm btn-ghost-dark" data-copy="https://cfr.annauniv.edu/research/academics/supervisor-list.php?type=civil" data-copy-label="AU Civil Supervisor URL">Copy</button>
+        </div>
+        <div class="auth-link-item">
+          <div class="auth-link-meta">
+            <div class="auth-link-title">IIT Madras Research Portal</div>
+            <div class="auth-link-url">https://research.iitm.ac.in/</div>
+          </div>
+          <a href="https://research.iitm.ac.in/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-light">Open</a>
+          <button type="button" class="btn btn-sm btn-ghost-dark" data-copy="https://research.iitm.ac.in/" data-copy-label="IITM Portal URL">Copy</button>
+        </div>
+        <div class="auth-link-item">
+          <div class="auth-link-meta">
+            <div class="auth-link-title">AcSIR CSIR-SERC Admissions</div>
+            <div class="auth-link-url">https://acsir.res.in/admissions/</div>
+          </div>
+          <a href="https://acsir.res.in/admissions/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-light">Open</a>
+          <button type="button" class="btn btn-sm btn-ghost-dark" data-copy="https://acsir.res.in/admissions/" data-copy-label="AcSIR Portal URL">Copy</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         3. UNIFIED SEARCH, FILTER BAR & 11 COLLEGE DIRECTORY CARDS
+         ========================================================================= -->
+    <section id="directory-section" class="filter-panel section-gap" aria-label="11 Chennai College Directory">
+      <div class="search-row">
+        <div class="input-wrap">
+          <span class="input-icon">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+          </span>
+          <input type="text" id="mainSearch" class="text-input with-icon" placeholder="Search colleges, Structural faculty, research topics, paper titles, or fellowships (e.g., Geopolymer, Sasmal, HTRA, VITREE)..." />
+        </div>
+        <select id="subdomainFilter" class="select-input" aria-label="Filter by Structural Sub-domain">
+          <option value="all">All Structural Sub-domains</option>
+          <option value="Earthquake & Seismic">Earthquake &amp; Seismic</option>
+          <option value="Concrete & Geopolymer">Concrete &amp; Geopolymer</option>
+          <option value="Steel & Composites">Steel &amp; Composites</option>
+          <option value="Retrofitting & Concrete">Retrofitting &amp; Concrete</option>
+          <option value="SHM & Smart Structures">SHM &amp; Smart Structures</option>
+          <option value="Blast, Wind & Bridges">Blast, Wind &amp; Bridges</option>
+        </select>
+        <button type="button" id="resetFiltersBtn" class="btn btn-outline">Reset</button>
+        <button type="button" id="toggleDirectoryBtn" class="btn btn-navy">Collapse Directory</button>
+      </div>
+
+      <div class="pills-row">
+        <div class="pill-group" role="group" aria-label="Quick category filters">
+          <button type="button" class="filter-pill active" data-filter="all">All (11)</button>
+          <button type="button" class="filter-pill" data-filter="national">National / AcSIR (2)</button>
+          <button type="button" class="filter-pill" data-filter="aucfr">Anna Univ CFR (3)</button>
+          <button type="button" class="filter-pill" data-filter="deemed">Deemed / Private (6)</button>
+          <button type="button" class="filter-pill" data-filter="non-exam">Has Non-Exam Stipend</button>
+          <button type="button" class="filter-pill" data-filter="high-exam">High Exam Stipend (&ge;₹30k)</button>
+        </div>
+        <div id="directoryCounter" class="result-meta">Showing 11 of 11 Chennai institutions</div>
+      </div>
+
+      <div id="collegeCardsGrid" class="cards-grid"></div>
+    </section>
+
+    <!-- =========================================================================
+         4. MAIN 5-TAB DEEP-DIVE WORKSPACE
+         ========================================================================= -->
+    <section id="workspace-section" class="workspace" aria-label="Integrated Research & Admission Workspace">
+      <div class="workspace-header">
+        <h2>Integrated Structural Research &amp; Admission Workspace</h2>
+        <p>Switch college-by-college and staff-by-staff to inspect Structural Engineering publication metrics, sequential abstracts, fellowships, and admission workflows.</p>
+      </div>
+
+      <div class="main-tabs-bar" role="tablist">
+        <button type="button" class="main-tab-btn active" role="tab" aria-selected="true" data-main-tab="tab-structural">1. Structural Research Hub (College &amp; Staff-wise)</button>
+        <button type="button" class="main-tab-btn" role="tab" aria-selected="false" data-main-tab="tab-stats">2. Statistical Report &amp; Analytics</button>
+        <button type="button" class="main-tab-btn" role="tab" aria-selected="false" data-main-tab="tab-fellowships">3. Fellowships &amp; 3-Year Estimator</button>
+        <button type="button" class="main-tab-btn" role="tab" aria-selected="false" data-main-tab="tab-dates">4. Admission Schedules (2026–27)</button>
+        <button type="button" class="main-tab-btn" role="tab" aria-selected="false" data-main-tab="tab-workflow">5. Workflows, Fees &amp; Checklist</button>
+      </div>
+
+      <!-- TAB 1: STRUCTURAL RESEARCH HUB (COLLEGE & STAFF-WISE) -->
+      <div id="tab-structural" class="tab-panel active" role="tabpanel">
+        <div class="sub-bar-label">Row A &bull; Select College Tab (All 11 Chennai Institutions)</div>
+        <div id="collegeTabsRow" class="college-tabs-row"></div>
+
+        <div id="collegeOverviewStrip"></div>
+
+        <div class="sub-bar-label">Row C &bull; Select Structural Engineering Staff Member</div>
+        <div id="staffTabsRow" class="staff-tabs-row"></div>
+
+        <div id="staffDetailArea"></div>
+      </div>
+
+      <!-- TAB 2: STATISTICAL RESEARCH REPORT & ANALYTICS -->
+      <div id="tab-stats" class="tab-panel" role="tabpanel">
+        <div class="charts-grid">
+          <div class="panel-box" style="margin-bottom:0;">
+            <h3 style="margin:0 0 4px; font-size:15.5px;">Institute-wise Total Papers vs. Indexed Journals</h3>
+            <p style="margin:0 0 12px; font-size:12px; color:var(--slate-500);">All 11 Chennai institutions ranked by combined Structural Engineering output.</p>
+            <div id="instBarChart" class="bar-chart"></div>
+          </div>
+          <div class="panel-box" style="margin-bottom:0;">
+            <h3 style="margin:0 0 4px; font-size:15.5px;">Structural Sub-Domain Breakdown</h3>
+            <p style="margin:0 0 12px; font-size:12px; color:var(--slate-500);">Guide count and combined publication volume across the 6 Structural specializations.</p>
+            <div id="subdomainBarChart" class="bar-chart"></div>
+          </div>
+        </div>
+
+        <div class="panel-box">
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:12px;">
+            <div>
+              <h3 style="margin:0 0 2px; font-size:15.5px;">Master Structural Faculty Publication Leaderboard (37 Guides)</h3>
+              <p style="margin:0; font-size:12px; color:var(--slate-500);">Click any faculty row to jump directly to their Staff-wise Dossier &amp; Sequential Abstracts in Tab 1.</p>
+            </div>
+            <div class="pill-group">
+              <button type="button" class="filter-pill active" data-lb-sort="papers">Total Papers</button>
+              <button type="button" class="filter-pill" data-lb-sort="journals">Indexed Journals</button>
+              <button type="button" class="filter-pill" data-lb-sort="ratio">Journal %</button>
+              <button type="button" class="filter-pill" data-lb-sort="college">College A–Z</button>
+            </div>
+          </div>
+          <div class="table-wrap" style="margin-bottom:0;">
+            <table>
+              <thead>
+                <tr>
+                  <th>#</th>
+                  <th>Faculty Name</th>
+                  <th>Institution</th>
+                  <th>Sub-Domain</th>
+                  <th>Total Papers</th>
+                  <th>Indexed Journals</th>
+                  <th>Journal %</th>
+                  <th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="leaderboardBody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div id="otherStreamsMatrixBox" class="panel-box" style="margin-bottom:0;">
+          <h3 style="margin:0 0 4px; font-size:15.5px;">Other Civil Engineering Streams — Headcount Only Matrix</h3>
+          <p style="margin:0 0 12px; font-size:12px; color:var(--slate-600);">
+            Strictly headcount data across the 6 non-structural Civil streams (individual profiles are intentionally omitted to keep focus on Structural Engineering).
+          </p>
+          <div class="table-wrap" style="margin-bottom:0;">
+            <table>
+              <thead>
+                <tr>
+                  <th>Chennai Institution</th>
+                  <th>BTCM</th>
+                  <th>Geotechnical</th>
+                  <th>Environmental</th>
+                  <th>Hydraulics &amp; Water</th>
+                  <th>Transportation</th>
+                  <th>RS &amp; GIS</th>
+                  <th>Total Other</th>
+                </tr>
+              </thead>
+              <tbody id="otherStreamsMatrixBody"></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <!-- TAB 3: FELLOWSHIPS & 3-YEAR STIPEND ESTIMATOR -->
+      <div id="tab-fellowships" class="tab-panel" role="tabpanel">
+        <div class="panel-box" style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px;">
+          <div>
+            <strong style="font-size:14px;">Candidate Mode Switcher</strong>
+            <div style="font-size:12px; color:var(--slate-600);">Toggle Exam-Passed vs. Not Exam-Passed columns in Table B below.</div>
+          </div>
+          <div class="pill-group">
+            <button type="button" class="filter-pill active" data-fmode="both">Compare Both</button>
+            <button type="button" class="filter-pill" data-fmode="exam">Exam-Passed Only (GATE/NET/JRF)</button>
+            <button type="button" class="filter-pill" data-fmode="non-exam">Not Exam-Passed Only</button>
+          </div>
+        </div>
+
+        <div class="estimator-box">
+          <strong style="font-size:15px; color:var(--navy-900);">Interactive 3-Year Stipend &amp; Net Balance Estimator (36 Months)</strong>
+          <div class="estimator-controls">
+            <div>
+              <label for="estCollege" style="display:block; font-size:12px; font-weight:700; margin-bottom:4px;">Select Chennai Institution</label>
+              <select id="estCollege" class="select-input"></select>
+            </div>
+            <div>
+              <label for="estStatus" style="display:block; font-size:12px; font-weight:700; margin-bottom:4px;">Candidate Qualification</label>
+              <select id="estStatus" class="select-input">
+                <option value="exam">Exam-Passed (GATE / NET / JRF)</option>
+                <option value="non-exam">Not Exam-Passed (University Entrance)</option>
+              </select>
+            </div>
+          </div>
+          <div id="estimatorOutput" class="estimator-output"></div>
+        </div>
+
+        <h3 style="margin:0 0 8px; font-size:15px;">Table A: National &amp; Tamil Nadu Ph.D. Fellowship Schemes</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Scheme</th>
+                <th>Monthly Stipend &amp; Benefits</th>
+                <th>Eligibility</th>
+                <th>Applicable Chennai Institutes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>PMRF (Prime Minister&#39;s Research Fellows)</strong></td>
+                <td><strong>₹70,000</strong> (Yrs 1–2) &rarr; <strong>₹75,000</strong> (Yr 3) &rarr; <strong>₹80,000/mo</strong> (Yrs 4–5) + ₹2L/yr grant</td>
+                <td>Direct/Lateral top academic &amp; research selection</td>
+                <td>IIT Madras</td>
+              </tr>
+              <tr>
+                <td><strong>CSIR / UGC-NET JRF &rarr; SRF</strong></td>
+                <td><strong>₹37,000/mo</strong> (Yrs 1–2) &rarr; <strong>₹42,000/mo</strong> (Yrs 3–5) + HRA</td>
+                <td>Qualified CSIR/UGC-NET JRF (Category 1)</td>
+                <td>All 11 Chennai Institutions (incl. CSIR-SERC)</td>
+              </tr>
+              <tr>
+                <td><strong>AICTE Doctoral Fellowship (ADF)</strong></td>
+                <td><strong>₹37,000/mo</strong> + HRA + ₹15,000/yr contingency</td>
+                <td>Valid GATE/NET + min. 70% PG (65% SC/ST)</td>
+                <td>AU CEG, SSN, Easwari (AICTE-approved Centers)</td>
+              </tr>
+              <tr>
+                <td><strong>TN Chief Minister&#39;s Research Fellowship (CMRF)</strong></td>
+                <td><strong>₹25,000/mo</strong> + ₹10,000–₹12,000/yr contingency</td>
+                <td>State-level CMRF Qualifying Exam</td>
+                <td>Anna University CEG &amp; State Centers</td>
+              </tr>
+              <tr>
+                <td><strong>Anna University 250 Merit Fellowship</strong></td>
+                <td><strong>₹25,000/mo</strong> (competitive CFR rank)</td>
+                <td>Full-Time AU CFR Entrance Merit Rank</td>
+                <td>AU CEG, SSN, Easwari</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 style="margin:0 0 8px; font-size:15px;">Table B: All 11 Chennai Institutions — Exam-Passed vs. Not Exam-Passed</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th style="width:22%;">Institution</th>
+                <th style="width:12%;">Est. Fee/Yr</th>
+                <th id="thExam" style="width:33%; background:var(--emerald-800);">Exam-Passed (GATE / NET / JRF)</th>
+                <th id="thNonExam" style="width:33%; background:var(--amber-800);">Not Exam-Passed (Entrance / Others)</th>
+              </tr>
+            </thead>
+            <tbody id="fellowshipMatrixBody"></tbody>
+          </table>
+        </div>
+
+        <div class="panel-box" style="background:var(--amber-50); border-color:#fcd34d; color:var(--amber-900); margin-bottom:0;">
+          <strong>Part-Time Scholars Policy:</strong> Working faculty and industry professionals enrolling in Part-Time / External mode must furnish an employer <strong>No Objection Certificate (NOC)</strong> and <strong>Service Certificate</strong>. Part-time scholars are not eligible for monthly stipends and pay regular semester tuition.
+        </div>
+      </div>
+
+      <!-- TAB 4: ADMISSION SCHEDULES & TIMELINES (2026-27) -->
+      <div id="tab-dates" class="tab-panel" role="tabpanel">
+        <div class="panel-box" style="background:var(--indigo-50); border-color:#a5b4fc; color:var(--indigo-900);">
+          <strong>Live Status Snapshot (December 22, 2026):</strong>
+          <strong>VITREE Jan 2027</strong> results released Dec 21, 2026 (Guide Selection on <strong>Jan 7, 2027</strong>).
+          Fresh applications for <strong>IIT Madras (Jul 2027)</strong>, <strong>Anna University CFR (Jul 2027)</strong>, <strong>CSIR-SERC AcSIR (Aug 2027)</strong>, and <strong>Sathyabama (Jul 2027)</strong> open between <strong>February and April 2027</strong>.
+        </div>
+
+        <div class="table-wrap" style="margin-bottom:0;">
+          <table>
+            <thead>
+              <tr>
+                <th>Admission Track</th>
+                <th>Covered Chennai Institutions</th>
+                <th>Typical Annual Cycles</th>
+                <th>Key Deadlines &amp; Preparation Notes</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Track 1: National / AcSIR</strong></td>
+                <td>IIT Madras, CSIR-SERC (AcSIR)</td>
+                <td>Bi-annual (Jan &amp; Jul/Aug)</td>
+                <td>IITM Jan 2027 closed Oct 30, 2026; Jul 2027 opens Mar–Apr 2027. AcSIR Aug 2027 opens Feb–Apr 2027.</td>
+              </tr>
+              <tr>
+                <td><strong>Track 2: Anna Univ. CFR (Centralized)</strong></td>
+                <td>AU CEG, SSN College of Engg., SRM Easwari</td>
+                <td>Bi-annual (Jan: Aug–Sep app; Jul: Feb–Mar app)</td>
+                <td><strong>Critical:</strong> Obtain recognized supervisor consent &amp; HOD/Principal endorsement <strong>3–5 days before</strong> CFR portal closure on <code>cfr.annauniv.edu</code>.</td>
+              </tr>
+              <tr>
+                <td><strong>Track 3: Deemed / Private Universities</strong></td>
+                <td>VIT Chennai, SRMIST KTR, Vel Tech, HITS, Sathyabama, Crescent</td>
+                <td>Bi-annual (Jan &amp; Jul / Summer &amp; Winter)</td>
+                <td>VITREE Jan 2027 results Dec 21 &rarr; Guide Sel Jan 7, 2027. Sathyabama Jul 2027 opens Mar 2027. GATE/NET holders typically exempt from written entrance tests.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <!-- TAB 5: 3-TRACK WORKFLOWS, FEES & CHECKLIST -->
+      <div id="tab-workflow" class="tab-panel" role="tabpanel">
+        <div class="three-col-grid">
+          <div class="workflow-card">
+            <h3>Track 1: IITM &amp; CSIR-SERC (AcSIR)</h3>
+            <ol>
+              <li>Verify valid GATE / CSIR-NET / UGC-NET score (or CFTI &ge; 8.0 CGPA for IITM).</li>
+              <li>Align research proposal with Structural Division faculty or SERC labs.</li>
+              <li>Apply online on <code>research.iitm.ac.in</code> or <code>acsir.res.in/admissions/</code>.</li>
+              <li>Clear departmental shortlisting and technical interview.</li>
+              <li>Activate HTRA / JRF fellowship and complete registration.</li>
+            </ol>
+          </div>
+          <div class="workflow-card">
+            <h3>Track 2: Anna Univ. CFR (CEG, SSN, Easwari)</h3>
+            <ol>
+              <li>Identify AU-recognized Structural supervisor with open scholar vacancies.</li>
+              <li>Secure written Supervisor Consent + HOD/Principal endorsement <strong>3–5 days early</strong>.</li>
+              <li>Submit online form on <code>cfr.annauniv.edu</code> using supervisor Ref ID.</li>
+              <li>Dispatch attested hardcopy packet (+ NOC if part-time) to CFR Chennai.</li>
+              <li>Qualify written test (70%; GATE/NET exempt) and interview (30%).</li>
+            </ol>
+          </div>
+          <div class="workflow-card">
+            <h3>Track 3: Deemed / Private Universities (6)</h3>
+            <ol>
+              <li>Apply directly on VITREE, SRMIST, Vel Tech, HITS, Sathyabama, or Crescent portals.</li>
+              <li>Upload UG/PG transcripts, 1–2 page Research Proposal/SOP, and pay app fee.</li>
+              <li>Take university entrance test (GATE/NET holders generally exempt).</li>
+              <li>Present research proposal at departmental interview.</li>
+              <li>Finalize guide allocation, institutional stipend/TRA, and semester tuition.</li>
+            </ol>
+          </div>
+        </div>
+
+        <h3 style="margin:0 0 8px; font-size:15px;">All 11 Chennai Institutions — Fee Comparison Table</h3>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Institution</th>
+                <th>Track</th>
+                <th>Est. Annual Tuition</th>
+                <th>Fee &amp; Admission Highlights</th>
+              </tr>
+            </thead>
+            <tbody id="feesTableBody"></tbody>
+          </table>
+        </div>
+
+        <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:10px; margin-bottom:8px;">
+          <h3 style="margin:0; font-size:15px;">Interactive 10-Item Document Preparation Checklist</h3>
+          <div style="display:flex; align-items:center; gap:10px;">
+            <span id="checklistProgressText" class="result-meta">0 / 10 completed (0%)</span>
+            <button type="button" id="resetChecklistBtn" class="btn btn-sm btn-outline">Reset Checklist</button>
+          </div>
+        </div>
+        <div class="progress-track">
+          <div id="checklistProgressBar" class="progress-fill"></div>
+        </div>
+        <div id="checklistGrid" class="checklist-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    Chennai Civil Engineering Ph.D. Admission, Portal, Supervisors &amp; Fellowships Hub (2026–2027) — Integrated Structural Engineering Research Hub &bull; Verify final deadlines and supervisor vacancies on official university portals.
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <script>
+    (function () {
+      "use strict";
+
+      /* =======================================================================
+         1. COMPLETE MATCHED DATA MODEL (11 INSTITUTIONS & 37 STRUCTURAL GUIDES)
+         ======================================================================= */
+      const STREAM_KEYS = [
+        { key: "btcm", label: "BTCM" },
+        { key: "gt", label: "Geotechnical" },
+        { key: "env", label: "Environmental" },
+        { key: "hwre", label: "Hydraulics & Water" },
+        { key: "tr", label: "Transportation" },
+        { key: "gis", label: "RS & GIS" }
+      ];
+
+      function makePapers(list) {
+        return list.map(function (p) {
+          return {
+            year: p[0],
+            title: p[1],
+            journal: p[2],
+            objective: p[3],
+            method: p[4],
+            outcome: p[5]
+          };
+        });
+      }
+
+      const INSTITUTES = [
+        {
+          id: "iitm",
+          shortName: "IIT Madras",
+          name: "IIT Madras",
+          track: "National / INI",
+          trackKey: "national",
+          location: "Guindy / Adyar, Chennai",
+          portals: [
+            { label: "Main Ph.D. Portal", url: "https://research.iitm.ac.in/" },
+            { label: "Structural Engg Faculty", url: "https://civil.iitm.ac.in/stru/faculty.php" }
+          ],
+          examFellowship: "₹37,000/mo (Yr 1–2) → ₹42,000/mo (Yr 3–5) [HTRA / PMRF up to ₹80k]",
+          nonExamFellowship: "N/A (GATE / National Test / IIT-CGPA mandatory for HTRA)",
+          examY12: 37000, examY3: 42000, nonExamY12: 0, nonExamY3: 0, annualFee: 26000,
+          hasNonExam: false, highExam: true,
+          feeNote: "Subsidized INI tuition (~₹26k/yr); HTRA/PMRF covers living expenses; App fee ~₹500.",
+          cycle: "Bi-annual (Jan & Jul); Jan 2027 closed Oct 30, 2026; Jul 2027 opens Mar–Apr 2027",
+          otherStreams: { btcm: 10, gt: 10, env: 9, hwre: 10, tr: 8, gis: 0 },
+          staff: [
+            {
+              id: "iitm-raghukanth",
+              name: "Prof. Raghukanth S. T. G.",
+              designation: "Professor & Head, Structural Engg. Division",
+              email: "stoffice@civil.iitm.ac.in",
+              subdomain: "Earthquake & Seismic",
+              totalPapers: 145, indexedJournals: 112,
+              research: "Seismic Hazard, Ground Motion Simulation, Earthquake Engineering, Stochastic Mechanics",
+              papers: makePapers([
+                [2025, "Probabilistic Seismic Hazard Microzonation and Ground Motion Modeling for Peninsular India", "Journal of Earthquake Engineering", "Develop refined probabilistic seismic hazard maps and site-specific response spectra for Peninsular Indian urban centers.", "Coupled stochastic finite-fault ground motion simulations with regional seismotectonic source zonation and local site amplification profiles.", "Generated high-resolution hazard curves enabling performance-based seismic design for critical civil infrastructure."],
+                [2023, "Stochastic Finite-Fault Simulation of Mega-Earthquakes for Tall RC Infrastructure", "Soil Dynamics and Earthquake Engineering", "Simulate realistic broadband acceleration time-histories of mega-earthquakes to assess tall RC building drift demands.", "Stochastic finite-fault slip modeling integrated with nonlinear multi-degree-of-freedom dynamic structural analysis.", "Demonstrated that long-period spectral pulses govern inter-storey drift in tall RC structures beyond standard codal spectra."],
+                [2021, "Random Vibration Response of Nuclear Containment Structures Under Non-Stationary Excitation", "Nuclear Engineering and Design", "Evaluate reliability and peak response statistics of nuclear containment shells under non-stationary seismic excitations.", "Analytical random vibration formulation combined with Karhunen-Loeve expansion and Monte Carlo validation.", "Provided computationally efficient exceedance probability bounds for safety-critical containment design."]
+              ])
+            },
+            {
+              id: "iitm-sengupta",
+              name: "Prof. Amlan Kumar Sengupta",
+              designation: "Professor",
+              email: "amlan@iitm.ac.in",
+              subdomain: "Retrofitting & Concrete",
+              totalPapers: 58, indexedJournals: 41,
+              research: "Seismic Retrofit of RC Buildings, Concrete Jacketing, Precast Wall Panels, Corrosion in Bridge Decks",
+              papers: makePapers([
+                [2026, "Experimental and Analytical Investigations on the Flexural Behaviour of One-Way Reinforced Concrete Slabs", "Journal of Structural Engineering, Madras", "Investigate flexural cracking, deflection progression, and ultimate load behavior of one-way RC slabs under service and overload conditions.", "Full-scale laboratory flexural testing paired with nonlinear moment-curvature and finite element modeling.", "Validated refined serviceability deflection equations and tension-stiffening parameters for Indian codal design."],
+                [2020, "Seismic Performance of Strengthened Reinforced Concrete Columns Using Concrete Jacketing", "Structures, Elsevier", "Assess lateral shear strength, stiffness, and ductility gains in deficient RC columns strengthened with reinforced concrete jackets.", "Reversed cyclic lateral loading tests on jacketed RC columns with varied interface roughening and dowel layouts.", "Concrete jacketing converted brittle shear failures into ductile flexural responses with over 60% lateral capacity gain."],
+                [2019, "Determination of the Causative Mechanism of Structural Distress in the Presidential Palace of India", "Engineering Failure Analysis", "Diagnose the root structural and material mechanisms causing distress in historic monumental masonry-concrete assemblies.", "Non-destructive forensic inspection, material characterization, and 3D finite element stress-path reconstruction.", "Identified differential thermal-moisture movement and foundation-stiffness variations, guiding targeted heritage conservation."]
+              ])
+            },
+            {
+              id: "iitm-menon",
+              name: "Prof. Arun Menon",
+              designation: "Professor",
+              email: "arunmenon@iitm.ac.in",
+              subdomain: "Earthquake & Seismic",
+              totalPapers: 92, indexedJournals: 64,
+              research: "Structural Safety of Historical Constructions, Masonry Mechanics, Seismic Vulnerability of Hill-Slope Buildings",
+              papers: makePapers([
+                [2023, "Seismic Performance of Reinforced Concrete Buildings on Hill Slopes: A Review", "Journal of The Institution of Engineers India: Series A", "Synthesize seismic failure mechanisms and design deficiencies of step-back and set-back RC buildings on steep hill slopes.", "Systematic review of post-earthquake reconnaissance, nonlinear pushover/time-history studies, and codal torsion provisions.", "Highlighted short-column shear concentration and severe plan-vertical torsional coupling requiring specialized hill-building detailing."],
+                [2021, "Out-of-Plane Seismic Assessment of Heritage Unreinforced Masonry Domes and Vaults", "International Journal of Architectural Heritage", "Evaluate out-of-plane overturning stability and collapse mechanisms of historic unreinforced masonry domes and vaults.", "Kinematic limit analysis combined with discrete-element and nonlinear macro-block seismic modeling.", "Established thrust-line safety margins and reversible minimal-intervention strengthening strategies for heritage monuments."],
+                [2019, "Seismic Vulnerability Indices for Historic Monumental Masonry Typologies in South India", "Bulletin of Earthquake Engineering", "Develop a rapid seismic vulnerability index tailored to South Indian stone and brick-lime monumental masonry structures.", "Field typology surveys, material testing, and analytical fragility calibration across representative heritage sites.", "Delivered a prioritized risk-screening framework for state archaeology and heritage conservation agencies."]
+              ])
+            },
+            {
+              id: "iitm-apparao",
+              name: "Prof. Appa Rao G.",
+              designation: "Professor",
+              email: "garao@iitm.ac.in",
+              subdomain: "Concrete & Geopolymer",
+              totalPapers: 138, indexedJournals: 96,
+              research: "Fracture Mechanics of Concrete, High-Strength Concrete, Shear Behaviour of RC Beams, Bond & Anchorage",
+              papers: makePapers([
+                [2024, "Size Effect and Fracture Energy Evaluation of High-Strength Steel Fibre Reinforced Concrete", "Construction and Building Materials", "Quantify structural size effect and fracture energy enhancement in high-strength concrete reinforced with hooked-end steel fibers.", "Three-point bending tests on geometrically similar notched beams analyzed via Bazant size-effect law.", "Steel fiber bridging substantially elevated fracture energy and mitigated brittle size-effect strength drop."],
+                [2022, "Shear Strength Models for Deep Reinforced Concrete Beams Without Web Reinforcement", "ACI Structural Journal", "Improve shear strength prediction for deep RC beams lacking web stirrups across varying shear-span-to-depth ratios.", "Strut-and-tie mechanics calibrated against a comprehensive experimental database of deep concrete beams.", "Proposed an explicit arch-action shear model outperforming conventional empirical design code equations."]
+              ])
+            },
+            {
+              id: "iitm-goswami",
+              name: "Prof. Rupen Goswami",
+              designation: "Professor",
+              email: "rg@iitm.ac.in",
+              subdomain: "Earthquake & Seismic",
+              totalPapers: 65, indexedJournals: 44,
+              research: "Seismic Design of RC & Steel Frame Structures, Performance-Based Seismic Design, Bridge Ductility",
+              papers: makePapers([
+                [2024, "Performance-Based Seismic Design of RC Frame-Shear Wall Dual Systems Under Near-Fault Pulses", "Engineering Structures", "Evaluate drift and plastic-hinge distribution in RC frame-shear wall dual systems subjected to velocity-pulse near-fault earthquakes.", "Nonlinear dynamic time-history analysis using fiber-section models across progressive wall-to-frame stiffness ratios.", "Identified optimal dual-system stiffness proportions that prevent soft-storey concentration under pulse-like ground motions."],
+                [2021, "Ductility Demand Assessment of Hollow Rectangular Bridge Piers Under Bidirectional Ground Motion", "Journal of Bridge Engineering, ASCE", "Quantify curvature ductility demands and biaxial interaction in hollow rectangular RC bridge piers.", "3D nonlinear cyclic fiber modeling validated against shake-table and quasi-static bidirectional pier tests.", "Demonstrated that bidirectional loading accelerates corner spalling, requiring enhanced corner-zone transverse confinement."]
+              ])
+            }
+          ]
+        },
+        {
+          id: "ceg",
+          shortName: "AU CEG",
+          name: "Anna University — CEG Campus",
+          track: "Anna University CFR",
+          trackKey: "aucfr",
+          location: "Guindy, Chennai",
+          portals: [
+            { label: "Centralized AU CFR Portal", url: "https://cfr.annauniv.edu/" },
+            { label: "CEG Civil Faculty", url: "https://departments.auegov.ac.in/civil/teaching" },
+            { label: "AU Civil Supervisor List", url: "https://cfr.annauniv.edu/research/academics/supervisor-list.php?type=civil" }
+          ],
+          examFellowship: "₹37,000/mo (AICTE ADF / JRF) or ₹25,000/mo (TN CMRF / AU Merit)",
+          nonExamFellowship: "₹25,000/mo (TN CMRF Exam / AU 250 Merit — Competitive Full-Time)",
+          examY12: 37000, examY3: 42000, nonExamY12: 25000, nonExamY3: 25000, annualFee: 28000,
+          hasNonExam: true, highExam: true,
+          feeNote: "State University CFR semester fee (~₹28k/yr); low thesis evaluation fee; App fee ~₹1,000.",
+          cycle: "AU CFR Bi-annual (Jan & Jul); Next July 2027 notice expected Feb–Mar 2027",
+          otherStreams: { btcm: 4, gt: 6, env: 5, hwre: 9, tr: 5, gis: 6 },
+          staff: [
+            {
+              id: "ceg-jaya",
+              name: "Dr. K. P. Jaya",
+              designation: "Professor & Head, Division of Structural Engineering",
+              email: "jayakp@annauniv.edu",
+              subdomain: "Earthquake & Seismic",
+              totalPapers: 118, indexedJournals: 82,
+              research: "Precast Concrete Structures, Soil-Structure Interaction, Earthquake Engineering, Concrete Structures",
+              papers: makePapers([
+                [2024, "Cyclic Seismic Behaviour of Precast Beam-Column Connections with Grouted Sleeve Couplers", "Structures", "Evaluate hysteretic energy dissipation, stiffness degradation, and joint integrity of precast beam-column connections using grouted couplers.", "Reversed cyclic loading of full-scale precast subassemblies paired with nonlinear ABAQUS finite element validation.", "Grouted sleeve couplers achieved emulative monolithic seismic performance up to 3.5% storey drift without brittle bar slip."],
+                [2022, "Dynamic Soil-Structure Interaction Effects on Tall RC Framed Buildings Founded on Soft Clay", "Soil Dynamics and Earthquake Engineering", "Quantify period elongation and base-shear modification in tall RC buildings resting on Chennai soft marine clay.", "Direct 3D finite element soil-foundation-structure dynamic time-history analysis compared with fixed-base models.", "Flexible soft-clay foundations significantly amplified lateral roof displacements, necessitating SSI-adjusted seismic drift checks."],
+                [2020, "Seismic Retrofitting of Exterior RC Beam-Column Joints Using Hybrid CFRP-Steel Haunches", "Journal of Building Engineering", "Develop a hybrid CFRP wrap and steel haunch retrofit scheme to relocate plastic hinges away from weak exterior beam-column joints.", "Experimental cyclic testing of control and retrofitted exterior RC joints under simulated earthquake loading.", "Successfully shifted flexural yielding into the beam span and increased joint load capacity by over 42%."]
+              ])
+            },
+            {
+              id: "ceg-senthil",
+              name: "Dr. R. Senthil",
+              designation: "Professor",
+              email: "senthilr@annauniv.edu",
+              subdomain: "Steel & Composites",
+              totalPapers: 112, indexedJournals: 78,
+              research: "Steel Structures, PEB & Space Frames, Transmission Towers, FRP Composites, SHM & Fibre Optic Sensors",
+              papers: makePapers([
+                [2023, "Buckling and Post-Buckling Behaviour of Pre-Engineered Tapered Steel Portal Frames", "Journal of Constructional Steel Research", "Examine lateral-torsional and web local buckling in slender tapered steel rafters of pre-engineered buildings (PEBs).", "Geometric and material nonlinear imperfect finite element analysis validated against scaled portal frame tests.", "Established web-taper ratio limits and flange bracing intervals that maximize load capacity without premature web crippling."],
+                [2017, "On the Tensile Capacity of Single-Bolted Connections Between GFRP Angles and Gusset Plates", "KSCE Journal of Civil Engineering", "Determine bearing, shear-out, and net-tension failure modes of bolted pultruded GFRP angle connections.", "Experimental tension testing varying end distance, bolt diameter, and tightening torque.", "Provided safe edge-distance ratios to avoid brittle shear-out failure in pultruded GFRP truss joints."],
+                [2016, "Behavior of CFRP Strengthened Circular Hollow Sections Under Axial Static and Cyclic Loading", "KSCE Journal of Civil Engineering", "Assess axial compression and cyclic buckling resistance of circular hollow steel (CHS) tubes externally wrapped with CFRP.", "Static and cyclic axial compression tests on bare and multi-layer CFRP-strengthened CHS columns.", "CFRP confinement effectively delayed outward local elephant-foot buckling and boosted axial load capacity."]
+              ])
+            },
+            {
+              id: "ceg-beulah",
+              name: "Dr. G. Beulah Gnana Ananthi",
+              designation: "Associate Professor",
+              email: "beulahceg@gmail.com",
+              subdomain: "Steel & Composites",
+              totalPapers: 74, indexedJournals: 58,
+              research: "Cold-Formed Steel Structures, Built-Up CFS Beams & Columns, Finite Element Modelling, Composite Structures",
+              papers: makePapers([
+                [2024, "Axial Compression Capacity of Built-Up Cold-Formed Steel Back-to-Back Sigma Columns with Stiffeners", "Thin-Walled Structures", "Investigate local-distortional-global buckling interaction in built-up cold-formed steel (CFS) back-to-back sigma columns.", "Experimental stub-to-slender column compression tests combined with parametric ABAQUS FE modeling and Direct Strength Method (DSM) checks.", "Intermediate web stiffeners and optimized fastener spacing increased axial capacity and refined DSM design reliability."],
+                [2022, "Numerical and Experimental Investigation on Distortional Buckling of Cold-Formed Steel Lipped Channels", "Structures", "Evaluate distortional buckling strength and post-buckling reserve of perforated and unperforated CFS lipped channel columns.", "Compression experiments paired with nonlinear shell-element FE simulations across varied lip lengths and slenderness ratios.", "Quantified strength reduction due to web openings and proposed modified DSM equations for perforated channels."],
+                [2017, "State-of-the-Art Review on Cold-Formed Steel Channel Sections Under Compression", "Journal of Structural Engineering", "Synthesize experimental, analytical, and codal developments for cold-formed steel channel compression members.", "Critical review of AISI, AS/NZS, Eurocode 3, and IS 801 provisions for local, distortional, and flexural-torsional buckling.", "Identified research gaps in built-up CFS fastener spacing and high-strength steel imperfection sensitivity."]
+              ])
+            },
+            {
+              id: "ceg-greeshma",
+              name: "Dr. S. Greeshma",
+              designation: "Professor",
+              email: "Check department page",
+              subdomain: "Earthquake & Seismic",
+              totalPapers: 68, indexedJournals: 46,
+              research: "Earthquake Resistant Design, Shear Wall-Slab Joints, Finite Element Analysis, Sustainable Building Materials",
+              papers: makePapers([
+                [2023, "Seismic Performance of RC Shear Wall-Floor Slab Exterior Joints with Diagonal Reinforcement", "Journal of Structural Engineering", "Assess cyclic shear transfer and crack control in RC shear wall-to-floor slab joints detailed with diagonal bars.", "Reversed cyclic testing of exterior wall-slab subassemblies alongside 3D nonlinear FE analysis.", "Diagonal reinforcement significantly reduced joint pinching and improved energy dissipation under seismic reversals."],
+                [2021, "Nonlinear Finite Element Analysis of Hybrid Fibre Reinforced Concrete Coupling Beams", "Materials Today: Proceedings / Structures", "Model shear-ductility enhancement of short RC coupling beams cast with hybrid steel-polypropylene fiber concrete.", "Nonlinear concrete damage plasticity FE simulations calibrated against cyclic coupling beam experiments.", "Hybrid fibers suppressed diagonal tension splitting and enabled stable hysteretic response at high chord rotations."]
+              ])
+            }
+          ]
+        },
+        {
+          id: "serc",
+          shortName: "CSIR-SERC",
+          name: "CSIR-SERC (AcSIR Chennai)",
+          track: "National R&D / AcSIR",
+          trackKey: "national",
+          location: "Taramani, Chennai",
+          portals: [
+            { label: "CSIR-SERC Official Portal", url: "https://serc.res.in/" },
+            { label: "AcSIR Ph.D. Admission Portal", url: "https://acsir.res.in/admissions/" }
+          ],
+          examFellowship: "₹37,000/mo (JRF Yr 1–2) → ₹42,000/mo (SRF Yr 3–5) + HRA [CSIR/UGC-NET/GATE]",
+          nonExamFellowship: "Project Fellow ₹31,000/mo (via Sponsored CSIR-SERC Projects; AcSIR regular requires GATE/NET)",
+          examY12: 37000, examY3: 42000, nonExamY12: 31000, nonExamY3: 31000, annualFee: 22000,
+          hasNonExam: true, highExam: true,
+          feeNote: "AcSIR subsidized national R&D fee (~₹22k/yr); JRF/SRF + HRA or CSIR Project Fellow stipends.",
+          cycle: "AcSIR Bi-annual (Jan & Aug sessions); Aug 2027 opens Feb–Apr 2027",
+          otherStreams: { btcm: 4, gt: 2, env: 0, hwre: 2, tr: 3, gis: 1 },
+          staff: [
+            {
+              id: "serc-anandavalli",
+              name: "Dr. N. Anandavalli",
+              designation: "Director, CSIR-SERC (INAE Woman Engineer 2026)",
+              email: "director@serc.res.in",
+              subdomain: "Blast, Wind & Bridges",
+              totalPapers: 132, indexedJournals: 91,
+              research: "Blast & Impact Resistant Structures, Laced Reinforced Concrete, Protective Structures, Fatigue & Fracture",
+              papers: makePapers([
+                [2025, "Dynamic Response and Damage Assessment of Laced Reinforced Concrete Protective Walls Under Blast Loads", "International Journal of Impact Engineering", "Quantify rotational ductility and spall resistance of Laced Reinforced Concrete (LRC) walls under close-in explosive blasts.", "Field-calibrated hydrocode explicit FE simulations paired with pressure-impulse (P-I) damage curve generation.", "LRC continuous diagonal lacing doubled support rotation capacity and prevented hazardous rear-face concrete scabbing."],
+                [2022, "High-Velocity Multi-Hit Resistant Protective Composite Panels for Critical Defence Infrastructure", "Journal of Structural Engineering", "Design lightweight multi-layered composite panels capable of resisting repeated high-velocity projectile impacts.", "Ballistic impact experiments and nonlinear LS-DYNA penetration modeling across ceramic-UHPC-steel backing layers.", "Optimized multi-layer architecture reduced panel areal density by 30% while eliminating perforation under multi-hit impact."]
+              ])
+            },
+            {
+              id: "serc-sasmal",
+              name: "Dr.-Ing. Saptarshi Sasmal",
+              designation: "Scientist-G & Head, Special & Multifunctional Structures Lab (NASI Fellow 2026)",
+              email: "saptarshi@serc.res.in",
+              subdomain: "SHM & Smart Structures",
+              totalPapers: 158, indexedJournals: 118,
+              research: "Multifunctional Nanocomposite Concrete, Bridge Engineering, Smart Piezo Sensors, Self-Sensing Structures",
+              papers: makePapers([
+                [2025, "Evaluation of Longitudinal Force in Railway Bridges: Comparative Evaluation of Codal Provisions with Field Instrumentation", "Engineering Structures", "Benchmark international railway bridge longitudinal braking/traction force codes against full-scale field sensor data.", "Multi-sensor strain and displacement instrumentation on operational Indian railway bridges compared with UIC/IRS models.", "Revealed load-sharing through continuous welded rails that significantly reduces substructure longitudinal force demands."],
+                [2023, "Carbon Nanotube-Reinforced Self-Sensing Cementitious Composites for Real-Time Structural Health Monitoring", "Cement and Concrete Composites", "Develop piezoresistive carbon-nanotube (CNT) cementitious sensors capable of real-time strain and micro-crack detection.", "Electromechanical cyclic compression testing and microstructural dispersion analysis of functionalized CNT-mortar composites.", "Achieved high gauge factor and repeatable fractional resistivity change suitable for embedded bridge deck SHM."],
+                [2021, "Seismic Retrofitting of Gravity-Load Designed RC Beam-Column Sub-Assemblages Using Shape Memory Alloys", "Smart Materials and Structures", "Assess self-centering and residual-drift reduction in non-ductile RC joints retrofitted with superelastic Shape Memory Alloys (SMA).", "Reversed cyclic testing of gravity-designed RC beam-column joints equipped with external SMA bars.", "SMA retrofitting cut residual seismic drift by over 65% while restoring full flexural load capacity."]
+              ])
+            },
+            {
+              id: "serc-arunsundaram",
+              name: "Dr. B. Arun Sundaram",
+              designation: "Principal Scientist (CIDC Vishwakarma Award 2026)",
+              email: "arunsundaram@serc.res.in",
+              subdomain: "SHM & Smart Structures",
+              totalPapers: 64, indexedJournals: 45,
+              research: "Fibre Bragg Grating (FBG) Sensors, Wireless SHM, Railway Bridge Load Testing, Damage Detection",
+              papers: makePapers([
+                [2024, "Full-Scale Static and Dynamic Load Testing and Instrumentation of Urban MRTS Viaduct Bridge Spans", "Structural Monitoring and Maintenance", "Verify structural health, stiffness, and dynamic amplification of elevated urban MRTS viaduct spans under live train loads.", "Deployment of Fibre Bragg Grating (FBG) optical strain sensors and accelerometers for operational modal analysis.", "Confirmed elastic load-sharing behavior and established baseline modal fingerprints for long-term bridge health tracking."],
+                [2019, "Performance Evaluation of In-Service Open Web Girder Steel Railway Bridge Through Full-Scale Experimental Investigations", "Structural Monitoring and Maintenance", "Assess fatigue-critical member stresses and remaining load-carrying capacity of aging open-web steel railway girders.", "Field strain-gauge and vibration monitoring under controlled locomotive passes paired with updated 3D FE models.", "Identified secondary bending hotspots at gusset connections to prioritize preventive strengthening."],
+                [2016, "Wireless Strain Sensing System for Assessing Condition of Civil Infrastructure Facilities", "Gradevinar", "Develop a low-power wireless strain sensing network for rapid condition assessment of bridges and towers.", "Hardware integration of wireless sensor nodes validated against wired reference strain gauges in laboratory and field tests.", "Demonstrated accurate real-time strain telemetry with minimal installation downtime on operational structures."]
+              ])
+            },
+            {
+              id: "serc-manoj",
+              name: "Dr. Nartu Manoj Kumar",
+              designation: "Scientist-D",
+              email: "manojkumar.serc@csir.res.in",
+              subdomain: "Blast, Wind & Bridges",
+              totalPapers: 24, indexedJournals: 18,
+              research: "Structural Dynamics, Blast & Impact Engineering, Performance-Based Design",
+              papers: makePapers([
+                [2024, "Performance-Based Blast Design Curves for Reinforced Concrete Columns Under Close-In Detonations", "Engineering Structures", "Formulate performance-based blast design charts linking column detailing to axial load retention after close-in blasts.", "Parametric coupled Eulerian-Lagrangian FE blast simulations across varied transverse steel ratios and axial load levels.", "Delivered normalized pressure-impulse design envelopes for rapid blast-resistant column proportioning."],
+                [2022, "Dynamic Amplification Factors in Multi-Span Bridges Under High-Speed Moving Loads", "Journal of Bridge Engineering", "Investigate resonance and dynamic amplification in multi-span bridges traversed by high-speed train axle sequences.", "Analytical moving-load vehicle-bridge interaction modeling across resonant speed ranges and track irregularities.", "Quantified critical speed thresholds and damping ratios needed to limit deck vertical acceleration."]
+              ])
+            }
+          ]
+        },
+        {
+          id: "ssn",
+          shortName: "SSN",
+          name: "SSN College of Engineering",
+          track: "Anna University CFR",
+          trackKey: "aucfr",
+          location: "Kalavakkam (OMR), Chennai",
+          portals: [
+            { label: "Centralized AU CFR Portal", url: "https://cfr.annauniv.edu/" },
+            { label: "SSN Civil Faculty Directory", url: "https://www.ssn.edu.in/civil-engineering-department/faculty/" }
+          ],
+          examFellowship: "₹25,000–₹37,000/mo (SSN Internal JRF / AICTE ADF / Sponsored Projects)",
+          nonExamFellowship: "₹18,000–₹25,000/mo (SSN Institutional Research Fellowship for Full-Time Scholars)",
+          examY12: 31000, examY3: 35000, nonExamY12: 20000, nonExamY3: 22000, annualFee: 30000,
+          hasNonExam: true, highExam: true,
+          feeNote: "AU CFR semester tuition (~₹30k/yr) + strong SSN Internal Fellowship & seed grant support.",
+          cycle: "AU CFR Bi-annual (Jan & Jul) + SSN Internal Fellowship Interview; Next: Feb–Mar 2027",
+          otherStreams: { btcm: 1, gt: 2, env: 1, hwre: 1, tr: 1, gis: 0 },
+          staff: [
+            {
+              id: "ssn-sivakumar",
+              name: "Dr. Sivakumar Naganathan",
+              designation: "Professor & HoD",
+              email: "sivakumarn@ssn.edu.in",
+              subdomain: "Concrete & Geopolymer",
+              totalPapers: 95, indexedJournals: 68,
+              research: "Controlled Low Strength Materials (CLSM), Geopolymer Concrete, Sustainable Waste-Based Concrete, Structural Durability",
+              papers: makePapers([
+                [2024, "Mechanical and Microstructural Properties of Industrial By-Product Based Controlled Low Strength Concrete", "Construction and Building Materials", "Formulate sustainable Controlled Low Strength Materials (CLSM) using industrial incineration ash and quarry dust.", "Flowability, bleeding, unconfined compressive strength, and SEM-XRD microstructural testing.", "Achieved self-leveling flowability and excavatable strength targets while diverting high volumes of industrial waste."],
+                [2022, "Durability Performance of Alkali-Activated Slag and Fly Ash Concrete Exposed to Marine Sulphates", "Journal of Building Engineering", "Assess long-term sulphate and chloride durability of alkali-activated slag-fly ash concrete in coastal exposures.", "Accelerated marine sulphate immersion cycles tracking mass loss, residual strength, and microstructural changes.", "Slag-rich alkali-activated matrices exhibited superior sulphate resistance compared to conventional OPC control mixes."]
+              ])
+            },
+            {
+              id: "ssn-rajkumar",
+              name: "Dr. R. Rajkumar",
+              designation: "Associate Professor (AU Supervisor ID: 4110016)",
+              email: "rajkumarr@ssn.edu.in",
+              subdomain: "Steel & Composites",
+              totalPapers: 52, indexedJournals: 34,
+              research: "Plate Girders with Corrugated Webs, Buried uPVC Pipes, Sustainable Concrete with Metakaolin, Structural Bamboo",
+              papers: makePapers([
+                [2022, "Experimental Study on the Enhanced Strength of Concrete Using Metakaolin, Foundry Sand and Copper Slag", "Lecture Notes in Civil Engineering / IJCIET", "Evaluate synergistic strength gains when combining metakaolin with waste foundry sand and copper slag in structural concrete.", "Experimental compression, split-tensile, and flexural testing across progressive replacement ratios.", "Optimal ternary replacement improved 28-day compressive and flexural strength while reducing river sand usage."],
+                [2021, "Comparative Study of Bamboo and Steel as Reinforcement in Flexural and Compression Structural Members", "Lecture Notes in Civil Engineering, Springer", "Benchmark load-deflection and bond performance of treated bamboo-reinforced concrete members against steel-reinforced controls.", "Four-point flexural beam tests and axial column tests with moisture-sealed bamboo splints.", "Treated bamboo reinforcement proved viable for low-rise sustainable structural elements with adequate bond treatment."],
+                [2019, "Study on the Behaviour of Steel Plate Girder with Plane Web and Corrugated Web Under Shear", "Advances in Computational Sciences and Technology", "Compare shear buckling capacity and weight efficiency of trapezoidal corrugated-web steel plate girders vs. flat-web girders.", "Nonlinear finite element buckling analysis under combined shear and bending across varied web thicknesses.", "Corrugated webs eliminated transverse stiffeners and substantially elevated elastic shear buckling resistance."]
+              ])
+            },
+            {
+              id: "ssn-sangeetha",
+              name: "Dr. P. Sangeetha",
+              designation: "Associate Professor",
+              email: "sangeethap@ssn.edu.in",
+              subdomain: "Steel & Composites",
+              totalPapers: 61, indexedJournals: 42,
+              research: "Composite Space Trusses, Steel-Concrete Composite Slabs, Artificial Neural Networks in Structures, Retrofitting",
+              papers: makePapers([
+                [2023, "Ultimate Load Behaviour of Composite Space Trusses with Profiled Steel Decking", "KSCE Journal of Civil Engineering / Structures", "Evaluate ultimate flexural capacity and shear-stud interaction in double-layer space trusses with profiled steel composite slabs.", "Experimental static loading tests paired with nonlinear finite element parametric modeling.", "Profiled composite decking delayed top-chord buckling and improved overall truss stiffness by over 40%."],
+                [2021, "Flexural Strengthening of RC Beams Using Hybrid Basalt-Glass Fibre Reinforced Polymer Wraps", "Journal of Building Engineering", "Assess flexural strength and ductility improvement of RC beams retrofitted with hybrid basalt-glass FRP sheets.", "Four-point bending tests comparing single-fiber and hybrid BFRP-GFRP wrapping configurations.", "Hybrid wraps balanced high strength with improved post-cracking ductility and delayed premature debonding."]
+              ])
+            }
+          ]
+        },
+        {
+          id: "easwari",
+          shortName: "Easwari",
+          name: "SRM Easwari Engineering College",
+          track: "Anna University CFR",
+          trackKey: "aucfr",
+          location: "Ramapuram, Chennai",
+          portals: [
+            { label: "Centralized AU CFR Portal", url: "https://cfr.annauniv.edu/" },
+            { label: "Easwari Civil Faculty", url: "https://srmeaswari.ac.in/civil-engineering/faculty/" }
+          ],
+          examFellowship: "₹37,000/mo (AICTE ADF if allotted) or AU Merit / Sponsored R&D Grants",
+          nonExamFellowship: "No fixed institutional stipend (Teaching Assistantship / Funded Project JRF subject to availability)",
+          examY12: 37000, examY3: 42000, nonExamY12: 0, nonExamY3: 0, annualFee: 28000,
+          hasNonExam: false, highExam: false,
+          feeNote: "Standard AU CFR semester fee (~₹28k/yr); approach HOD 5 days prior to CFR deadline.",
+          cycle: "AU CFR Bi-annual (Jan & Jul); Approach HOD 5 days prior to CFR deadline",
+          otherStreams: { btcm: 2, gt: 2, env: 2, hwre: 2, tr: 1, gis: 0 },
+          staff: [
+            {
+              id: "eec-lavanya",
+              name: "Dr. S. Lavanya Prabha",
+              designation: "Professor & HoD",
+              email: "hod.civil@eec.srmrmp.edu.in",
+              subdomain: "Concrete & Geopolymer",
+              totalPapers: 48, indexedJournals: 31,
+              research: "Reactive Powder Concrete (RPC), Ultra-High Performance Concrete, Fibre Reinforced Concrete, Seismic Detailing",
+              papers: makePapers([
+                [2024, "Flexural and Impact Performance of Steel Fibre Reinforced Reactive Powder Concrete Structural Panels", "Structures", "Evaluate flexural toughness and drop-weight impact resistance of thin Reactive Powder Concrete (RPC) structural panels.", "Experimental four-point bending and repeated impact testing across varied steel fiber volume fractions.", "2% steel fiber RPC panels exhibited superior energy absorption and multi-cracking ductile behavior under impact."],
+                [2022, "Mechanical Strength Optimization of Ultra-High Performance Concrete Incorporating Silica Fume and Quartz Powder", "Materials Today: Proceedings", "Optimize binder-to-quartz-powder ratios for ultra-high-performance concrete under standard and thermal curing.", "Experimental mix optimization measuring compressive, split-tensile, and flexural strength up to 150 MPa.", "Dense particle packing with silica fume and quartz powder maximized compressive strength without autoclave curing."]
+              ])
+            },
+            {
+              id: "eec-malathy",
+              name: "Dr. R. Malathy",
+              designation: "Professor",
+              email: "Check department page",
+              subdomain: "Concrete & Geopolymer",
+              totalPapers: 86, indexedJournals: 58,
+              research: "Self-Compacting Concrete, Nano-Silica Concrete, Geopolymer Structural Elements, Durability & Corrosion",
+              papers: makePapers([
+                [2024, "Durability and Bond Behaviour of Nano-Silica Modified Self-Compacting Geopolymer Concrete Beams", "Construction and Building Materials", "Investigate rebar bond-slip and chemical durability of nano-silica modified self-compacting geopolymer concrete.", "Pull-out bond tests, EFNARC workability tests, and rapid chloride/acid resistance evaluations.", "2% nano-silica refined geopolymer pore structure, enhancing rebar bond strength and lowering chloride permeability."],
+                [2022, "Flexural Ductility of Reinforced Concrete Beams Incorporating Industrial Waste Aggregates", "Journal of Cleaner Production", "Assess flexural cracking and displacement ductility of RC beams using processed industrial slag aggregates.", "Full-scale RC beam flexural testing comparing conventional granite aggregate and waste-aggregate mixes.", "Waste-aggregate RC beams met codal deflection and ductility benchmarks while reducing embodied environmental impact."]
+              ])
+            },
+            {
+              id: "eec-gopalakrishnan",
+              name: "Dr. R. Gopalakrishnan",
+              designation: "Professor (AU Recognized Supervisor)",
+              email: "gopalakrishnan.r@eec.srmrmp.edu.in",
+              subdomain: "Concrete & Geopolymer",
+              totalPapers: 34, indexedJournals: 19,
+              research: "Geopolymer Concrete, Concrete Technology, Sustainable Construction Materials, Structural Durability",
+              papers: makePapers([
+                [2023, "Strength and Microstructural Evaluation of Ambient-Cured Fly Ash–GGBS Geopolymer Concrete Columns", "Indian Concrete Journal / Scopus", "Determine axial load capacity and microstructural hydration of ambient-cured fly ash–GGBS geopolymer short columns.", "Axial column compression testing coupled with SEM and FTIR characterization of aluminosilicate gel.", "Ambient-cured GGBS-blended geopolymer columns achieved axial capacities comparable to OPC columns."],
+                [2021, "Sulphate and Acid Resistance of Blended Geopolymer Structural Mortar Mixes", "Journal of Building Pathology and Rehabilitation", "Compare chemical degradation of blended geopolymer mortars vs. OPC mortars under sulphuric acid and sulphate attack.", "Immersion weight-loss and residual compressive strength tracking over 90-day exposure periods.", "Geopolymer mortars retained over 85% residual strength due to absence of vulnerable calcium hydroxide phases."]
+              ])
+            }
+          ]
+        },
+        {
+          id: "vit",
+          shortName: "VIT Chennai",
+          name: "VIT Chennai",
+          track: "Deemed / Private",
+          trackKey: "deemed",
+          location: "Vandalur–Kelambakkam Road, Chennai",
+          portals: [
+            { label: "VITREE 2027 Research Admissions", url: "https://chennai.vit.ac.in/admissions/research/" },
+            { label: "VIT Chennai Civil Faculty", url: "https://chennai.vit.ac.in/school-of-civil-engineering-sce/sce-civil-faculty/" },
+            { label: "VIT SCE Research Groups", url: "https://chennai.vit.ac.in/school-of-civil-engineering-sce/sce-research-group/" }
+          ],
+          examFellowship: "AICTE Norms Stipend (₹31,000–₹37,000/mo) for Valid GATE / NET holders",
+          nonExamFellowship: "Teaching-cum-Research Assistantship (TRA ~₹15,000–₹20,000/mo subject to VIT norms; Tuition ₹40k/yr)",
+          examY12: 31000, examY3: 35000, nonExamY12: 18000, nonExamY3: 20000, annualFee: 40000,
+          hasNonExam: true, highExam: true,
+          feeNote: "Annual tuition ₹40,000/yr + ₹10,000 thesis fee; VITREE app fee ₹1,200.",
+          cycle: "VITREE Bi-annual (Jan & Jul); Jan 2027 CBT Dec 6, 2026 | Results Dec 21, 2026 | Guide Sel Jan 7, 2027",
+          otherStreams: { btcm: 7, gt: 8, env: 9, hwre: 6, tr: 5, gis: 4 },
+          staff: [
+            {
+              id: "vit-vasugi",
+              name: "Dr. V. Vasugi",
+              designation: "Professor HAG & Dean, School of Civil Engineering",
+              email: "deancc.sce@vit.ac.in",
+              subdomain: "Concrete & Geopolymer",
+              totalPapers: 94, indexedJournals: 71,
+              research: "Nano Materials in Construction, Geopolymer Concrete, Repair & Strengthening, High-Rise Buildings, FRC",
+              papers: makePapers([
+                [2024, "Mechanical and Durability Behaviour of Nano-Modified Alkali-Activated Concrete Structural Elements", "Construction and Building Materials", "Investigate mechanical and permeation enhancements in alkali-activated concrete modified with nano-silica and nano-alumina.", "Compressive, flexural, sorptivity, and SEM-EDX microstructural evaluations across nano-additive dosages.", "Nano-modification densified the binder matrix, markedly improving flexural strength and chloride resistance."],
+                [2022, "Flexural Strengthening of Pre-Damaged RC Beams Using Sustainable Hybrid Fibre Composites", "Structural Concrete", "Evaluate flexural capacity restoration of pre-cracked RC beams retrofitted with natural-synthetic hybrid fiber composites.", "Four-point bending tests on pre-damaged and strengthened beams tracking crack propagation and ductility.", "Hybrid fiber composites restored 100%+ of virgin beam strength while improving crack distribution."]
+              ])
+            },
+            {
+              id: "vit-elavenil",
+              name: "Dr. S. Elavenil",
+              designation: "Professor",
+              email: "elavenil.s@vit.ac.in",
+              subdomain: "SHM & Smart Structures",
+              totalPapers: 126, indexedJournals: 92,
+              research: "Composite Structures, Dynamic FE Simulation, Structural Health Monitoring, AI/ML & Deep Learning in Structures, Blast Loading",
+              papers: makePapers([
+                [2024, "Structural Performance of Flexural and Shear-Deficient Pre-Cracked RC Beams Retrofitted with Knitted Glass FRCM", "International Journal of Concrete Structures and Materials", "Assess effectiveness of knitted glass Fabric-Reinforced Cementitious Matrix (FRCM) for retrofitting pre-cracked RC beams.", "Experimental monotonic and cyclic loading of flexural- and shear-deficient beams with knitted FRCM overlays.", "Knitted glass FRCM significantly enhanced shear and flexural capacity with superior matrix-to-concrete compatibility."],
+                [2023, "Machine Learning Model for Predicting Crack Detection and Pattern Recognition of Geopolymer Concrete Beams", "Construction and Building Materials", "Develop computer-vision and machine learning models for automated crack detection in geopolymer RC beams.", "Convolutional neural network (CNN) training on high-resolution flexural beam crack image datasets.", "Achieved >95% crack classification accuracy, enabling rapid automated structural inspection."],
+                [2022, "Flexural Behaviour of Geopolymer Concrete Beams Reinforced with BFRP and GFRP Polymer Composites", "Advances in Structural Engineering", "Compare flexural load-deflection and serviceability of geopolymer concrete beams reinforced with Basalt vs. Glass FRP bars.", "Experimental four-point bending tests paired with nonlinear analytical curvature predictions.", "BFRP-reinforced geopolymer beams demonstrated higher stiffness and improved crack control over GFRP counterparts."]
+              ])
+            },
+            {
+              id: "vit-helen",
+              name: "Dr. M. Helen Santhi",
+              designation: "Professor",
+              email: "helensanthi.m@vit.ac.in",
+              subdomain: "Earthquake & Seismic",
+              totalPapers: 88, indexedJournals: 63,
+              research: "Earthquake Dynamic Analysis, Seismic Resilience of Masonry Infilled RC Frames, Ductility Design",
+              papers: makePapers([
+                [2024, "Seismic Fragility Assessment of Masonry-Infilled RC Frames with Soft-Storey Irregularities", "Structures", "Derive seismic fragility curves for multi-storey RC frames with open ground storeys and varied masonry infill layouts.", "Incremental dynamic analysis (IDA) using 20 scaled earthquake records on nonlinear macro-modeled frames.", "Quantified severe collapse-probability spikes in soft-storey frames and verified bracing/shear-wall mitigation."],
+                [2022, "Nonlinear Time-History Response of Base-Isolated Multi-Storey Buildings on Soft Soil", "Journal of Earthquake and Tsunami", "Evaluate base-isolation effectiveness for multi-storey RC buildings founded on soft alluvial soils.", "Coupled nonlinear time-history analysis comparing fixed-base and lead-rubber-bearing isolated buildings.", "Base isolation cut storey accelerations by over 55%, though isolator displacement demands increased on soft soil."]
+              ])
+            },
+            {
+              id: "vit-karthiyaini",
+              name: "Dr. S. Karthiyaini",
+              designation: "Professor",
+              email: "karthiyaini.s@vit.ac.in",
+              subdomain: "Concrete & Geopolymer",
+              totalPapers: 72, indexedJournals: 54,
+              research: "Geopolymer & Alkali-Activated Concrete, IoT Strain Gauge Monitoring, Genetic Algorithm & ML Mix Optimization",
+              papers: makePapers([
+                [2024, "Real-Time IoT Strain-Gauge Monitoring and ML Prediction of Geopolymer Concrete Beams Under Cyclic Loading", "Measurement / Structures", "Integrate IoT wireless strain gauges with ML algorithms for real-time cyclic health monitoring of geopolymer beams.", "Experimental cyclic flexural testing streaming live IoT sensor data into trained regression/anomaly models.", "Delivered accurate real-time deflection and damage-state prediction with sub-second latency."],
+                [2022, "Genetic Algorithm-Based Mix Proportioning of Ambient-Cured Alkali-Activated Slag Concrete", "Journal of Building Engineering", "Automate multi-objective mix design of alkali-activated slag concrete balancing strength, cost, and CO2 footprint.", "Genetic algorithm optimization trained on experimental binder-activator datasets and validated with trial mixes.", "Reduced alkaline activator cost by 18% while meeting target 28-day structural strength."]
+              ])
+            }
+          ]
+        },
+        {
+          id: "srmist",
+          shortName: "SRMIST",
+          name: "SRMIST Kattankulathur",
+          track: "Deemed / Private",
+          trackKey: "deemed",
+          location: "Kattankulathur (GST Road), Chennai",
+          portals: [
+            { label: "SRMIST Ph.D. Admission Portal", url: "https://www.srmist.edu.in/admission-india/phd/" },
+            { label: "SRMIST Civil Department", url: "https://www.srmist.edu.in/department/department-of-civil-engineering/" }
+          ],
+          examFellowship: "₹25,000/mo (SRMIST Full-Time Stipend, Max 3 yrs) + GATE/NET Written Test Exemption",
+          nonExamFellowship: "₹25,000/mo (ALL provisionally registered Full-Time Ph.D. scholars for up to 3 years)",
+          examY12: 25000, examY3: 25000, nonExamY12: 25000, nonExamY3: 25000, annualFee: 30000,
+          hasNonExam: true, highExam: false,
+          feeNote: "Tuition ₹30k initial sem, ₹15k/sem thereafter (~₹30k/yr avg); App fee ₹1,200.",
+          cycle: "Bi-annual (Jan & Jul sessions); Tuition ₹30k initial sem, ₹15k/sem thereafter",
+          otherStreams: { btcm: 5, gt: 6, env: 6, hwre: 5, tr: 4, gis: 4 },
+          staff: [
+            {
+              id: "srm-satyanarayanan",
+              name: "Dr. K. S. Satyanarayanan",
+              designation: "Professor",
+              email: "satyanak@srmist.edu.in",
+              subdomain: "Earthquake & Seismic",
+              totalPapers: 114, indexedJournals: 79,
+              research: "Infilled Frames, Seismic Interface Materials, High-Strength Concrete Shear, Structural Retrofit",
+              papers: makePapers([
+                [2024, "Cyclic Lateral Performance of RC Frames with Innovative Soft-Interface Masonry Infill Systems", "Engineering Structures", "Mitigate brittle masonry infill-frame interaction using elastomeric and cellular soft-interface separation layers.", "Reversed cyclic lateral testing of scaled RC frames with conventional vs. soft-interface masonry infills.", "Soft interface delayed diagonal strut crushing and increased frame displacement ductility by over 45%."],
+                [2022, "Shear Strength and Ductility of Basalt-Fibre Reinforced High-Strength Concrete Deep Beams", "Structures", "Assess diagonal shear strength enhancement of high-strength deep beams reinforced with chopped basalt fibers.", "Experimental shear testing of deep beams with varied shear-span ratios and basalt fiber dosages.", "Basalt fibers restrained diagonal crack width and boosted shear capacity without congested stirrup cages."]
+              ])
+            },
+            {
+              id: "srm-gunasekaran",
+              name: "Dr. K. Gunasekaran",
+              designation: "Professor & CoE",
+              email: "gunasekk@srmist.edu.in",
+              subdomain: "Concrete & Geopolymer",
+              totalPapers: 128, indexedJournals: 89,
+              research: "Coconut Shell Lightweight Concrete, Steel-Concrete-Steel Double Skin Elements, Ferrocement, Self-Compacting Concrete",
+              papers: makePapers([
+                [2024, "Performance of Axially Loaded Coconut Shell Aggregate Concrete Composite Columns Under Concentric Load", "Construction and Building Materials", "Evaluate axial load capacity and confinement behavior of steel-tube composite columns filled with coconut shell lightweight concrete.", "Experimental concentric axial compression tests and nonlinear FE simulations of lightweight CFST columns.", "Achieved high strength-to-weight efficiency and ductile post-peak behavior suitable for sustainable low-carbon framing."],
+                [2022, "Structural Testing of Full-Scale Prototype Building Constructed Using Lightweight Coconut Shell Concrete", "Journal of Building Engineering", "Validate real-world serviceability, thermal comfort, and structural integrity of a full-scale coconut shell concrete building.", "Construction and multi-year instrumentation of a full-scale prototype structure under service loads.", "Confirmed structural compliance with IS 456 benchmarks and ~20% dead-load reduction over conventional concrete."],
+                [2020, "Flexural and Shear Behaviour of Steel-Concrete-Steel Double Skin Composite Beams", "Structures", "Investigate composite action and shear-connector spacing in Steel-Concrete-Steel (SCS) double-skin beams.", "Four-point flexural testing of SCS beams with lightweight concrete cores and welded stud connectors.", "SCS beams exhibited exceptional flexural ductility and prevented brittle concrete crushing under overload."]
+              ])
+            },
+            {
+              id: "srm-umamaheswari",
+              name: "Dr. N. Umamaheswari",
+              designation: "Professor",
+              email: "umamahen@srmist.edu.in",
+              subdomain: "Steel & Composites",
+              totalPapers: 64, indexedJournals: 44,
+              research: "Steel-Concrete Composite Beams, Bio-Concrete, Cold-Formed Steel Sections, Finite Element Analysis",
+              papers: makePapers([
+                [2024, "Self-Healing Bio-Concrete Beams Reinforced with Recycled Steel Fibres Under Flexural Fatigue", "Journal of Building Engineering", "Assess autonomous crack healing and fatigue-life extension in bacterial bio-concrete beams reinforced with recycled steel fibers.", "Cyclic flexural fatigue testing with crack-healing monitoring via SEM and ultrasonic pulse velocity.", "Bacterial calcite precipitation sealed micro-cracks up to 0.4 mm and significantly extended fatigue life."],
+                [2022, "Shear Connector Behaviour in Push-Out Tests of Profiled Steel-Concrete Composite Slabs", "Journal of Constructional Steel Research", "Quantify shear-slip capacity of headed stud and perfobond connectors in profiled steel-deck composite slabs.", "Standard Eurocode push-out experiments paired with 3D nonlinear FE contact modeling.", "Established refined stud reduction factors for deep-profiled steel decking geometries."]
+              ])
+            }
+          ]
+        },
+        {
+          id: "veltech",
+          shortName: "Vel Tech",
+          name: "Vel Tech Rangarajan Dr. Sagunthala R&D Institute",
+          track: "Deemed / Private",
+          trackKey: "deemed",
+          location: "Avadi, Chennai",
+          portals: [
+            { label: "Vel Tech Ph.D. Online Application", url: "https://apps.veltech.edu.in/phdapplication/" },
+            { label: "Vel Tech Civil Faculty Directory", url: "https://www.veltech.edu.in/civil/faculty/" }
+          ],
+          examFellowship: "₹37,000/mo (Yr 1–2) → ₹42,000/mo (Yr 3) [Chancellor GATE Special] | ₹25,000/mo (NET)",
+          nonExamFellowship: "₹15,000–₹31,000/mo (Performance-Based on Entrance & Interview) + Seed Grant up to ₹3 Lakhs",
+          examY12: 37000, examY3: 42000, nonExamY12: 20000, nonExamY3: 25000, annualFee: 36000,
+          hasNonExam: true, highExam: true,
+          feeNote: "Annual tuition ~₹36,000/yr + Q1 APC support, travel grants, and up to ₹3L Seed Grant.",
+          cycle: "Bi-annual (Summer & Winter 2026–27); Q1 APC support & travel grants included",
+          otherStreams: { btcm: 2, gt: 3, env: 3, hwre: 2, tr: 2, gis: 1 },
+          staff: [
+            {
+              id: "vt-kandasamy",
+              name: "Dr. S. Kandasamy",
+              designation: "Professor (Faculty ID: TTS 2867)",
+              email: "drskandasamy@veltech.edu.in",
+              subdomain: "Steel & Composites",
+              totalPapers: 62, indexedJournals: 43,
+              research: "Composite Structural Panels, Fibre Reinforced Aerated Concrete (DRDO), Cold-Formed Steel, Bridge SHM",
+              papers: makePapers([
+                [2024, "Development of Fibre Reinforced Aerated Concrete with Epoxy Coating for Lightweight Structural Wall Panels", "Construction and Building Materials", "Develop lightweight, impact-resistant aerated concrete wall panels reinforced with fibers and protective epoxy coatings.", "Density, compressive, flexural, and water-absorption testing tailored for rapid-deployment DRDO shelters.", "Epoxy-coated fiber aerated panels cut dead weight by 40% while meeting structural flexural and moisture resistance criteria."],
+                [2022, "Vibration-Based Structural Health Monitoring of Long-Span Steel Railway Bridges", "Journal of Civil Structural Health Monitoring", "Detect early stiffness loss in long-span steel truss railway bridges using operational vibration signatures.", "Ambient vibration modal identification combined with FE model updating.", "Enabled reliable detection of simulated truss-member damage from shifts in modal curvature."]
+              ])
+            },
+            {
+              id: "vt-chithambar",
+              name: "Dr. A. Chithambar Ganesh",
+              designation: "Associate Professor (Faculty ID: TTS 3539)",
+              email: "Check department page",
+              subdomain: "Concrete & Geopolymer",
+              totalPapers: 78, indexedJournals: 61,
+              research: "Geopolymer Concrete, High-Volume Fly Ash Concrete, Fibre-Reinforced Geopolymer Beams, AI Strength Modeling",
+              papers: makePapers([
+                [2024, "Effect of Controlled Permeable Formwork Liner on Durability of Very High-Volume Ultra-Fine Fly Ash Concrete", "Journal of Building Engineering", "Improve surface-zone durability of high-volume fly ash concrete using Controlled Permeable Formwork (CPF) liners.", "Surface hardness, sorptivity, carbonation, and chloride penetration testing comparing CPF vs. impermeable steel formwork.", "CPF liners drained excess surface water, lowering near-surface porosity and boosting chloride resistance by >35%."],
+                [2022, "Flexural Toughness and Ductility of Fibre-Reinforced Ambient-Cured Geopolymer Concrete Beams", "Structures", "Assess flexural toughness and crack-bridging ductility of ambient-cured geopolymer beams with hybrid fibers.", "Four-point flexural testing and toughness-index evaluation across varied fiber dosages.", "Hybrid fiber reinforcement eliminated brittle tension failure and significantly enhanced post-cracking energy absorption."]
+              ])
+            },
+            {
+              id: "vt-aswin",
+              name: "Dr. K. R. Aswin Sidhaarth",
+              designation: "Professor (Faculty ID: TTS 2306)",
+              email: "Check department page",
+              subdomain: "Retrofitting & Concrete",
+              totalPapers: 46, indexedJournals: 31,
+              research: "FRP Retrofitting of RC Structures, Durability of Marine Concrete, Non-Destructive Evaluation",
+              papers: makePapers([
+                [2023, "Confinement Effectiveness of Hybrid FRP-Wrapped Concrete Columns Under Eccentric Axial Loading", "Composite Structures", "Quantify axial-flexural interaction and confinement gains of hybrid CFRP-GFRP wrapped RC columns under eccentric loads.", "Experimental eccentric compression tests paired with analytical P-M interaction curve modeling.", "Hybrid FRP wrapping expanded the P-M failure envelope and improved ultimate axial strain capacity."],
+                [2021, "Response Surface Optimization of Supplementary Cementitious Concrete Exposed to Coastal Chlorides", "Materials Today: Proceedings", "Optimize slag and metakaolin dosages for coastal marine concrete using Response Surface Methodology (RSM).", "Central composite experimental design evaluating compressive strength and rapid chloride permeability.", "Delivered an optimal low-permeability binder blend minimizing chloride diffusion in coastal structures."]
+              ])
+            }
+          ]
+        },
+        {
+          id: "hits",
+          shortName: "HITS",
+          name: "Hindustan Institute of Technology & Science — HITS",
+          track: "Deemed / Private",
+          trackKey: "deemed",
+          location: "Padur (OMR), Chennai",
+          portals: [
+            { label: "HITS Civil & Structural Dept", url: "https://hindustanuniv.ac.in/bachelor-of-technology-btech-civil-engineering/" },
+            { label: "HITS Online Admissions", url: "https://apply.hindustanuniv.ac.in/" }
+          ],
+          examFellowship: "₹20,000–₹25,000/mo (HITS Research Fellowship + GATE/NET Written Test Exemption)",
+          nonExamFellowship: "₹15,000–₹18,000/mo (HITS Institutional Teaching/Research Fellowship for Full-Time Scholars)",
+          examY12: 22000, examY3: 25000, nonExamY12: 15000, nonExamY3: 18000, annualFee: 40000,
+          hasNonExam: true, highExam: false,
+          feeNote: "Annual tuition ~₹40,000/yr; equipped with 100T Column Frame & 20T Cyclic Loading Frame.",
+          cycle: "Bi-annual (Jan & Jul); Equipped with 100T Column Frame & 20T Cyclic Loading Frame",
+          otherStreams: { btcm: 2, gt: 2, env: 3, hwre: 1, tr: 2, gis: 1 },
+          staff: [
+            {
+              id: "hits-joanna",
+              name: "Dr. P. S. Joanna",
+              designation: "Professor",
+              email: "Check department page",
+              subdomain: "Earthquake & Seismic",
+              totalPapers: 84, indexedJournals: 58,
+              research: "Pultruded GFRP Moment-Resisting Frames, Cold-Formed Steel Columns, Sustainable Seismic Concrete, High-Volume Fly Ash RC",
+              papers: makePapers([
+                [2024, "Structural Characterisation of Moment-Resisting Frames with Pultruded GFRP Sections and Sustainable Concrete Under Cyclic Loading", "Structures", "Assess seismic cyclic performance of moment-resisting frames built with pultruded GFRP profiles and sustainable concrete.", "Reversed cyclic lateral loading tests on frame subassemblies evaluating stiffness, ductility, and joint integrity.", "Demonstrated stable lateral resistance and high corrosion immunity suitable for coastal seismic zones."],
+                [2022, "Flexural Behaviour of Concrete Beams Reinforced with Hybrid Steel and GFRP Rebars", "Engineering Structures", "Balance corrosion resistance and flexural ductility in RC beams using hybrid steel and GFRP reinforcement layouts.", "Four-point flexural testing measuring crack width, service deflection, and ultimate ductility index.", "Hybrid steel-GFRP layouts overcame the low elastic modulus of pure GFRP while protecting outer cover zones from corrosion."]
+              ])
+            },
+            {
+              id: "hits-jessy",
+              name: "Dr. Jessy Rooby",
+              designation: "Professor",
+              email: "Check department page",
+              subdomain: "Blast, Wind & Bridges",
+              totalPapers: 69, indexedJournals: 46,
+              research: "Wind Engineering of Tall Structures, Aerodynamic Bridge Prototypes, Transmission Towers Under Cyclone Loading",
+              papers: makePapers([
+                [2023, "Experimental Validation of Aerodynamic Force Mitigation Prototypes for Long-Span Cable Bridges", "Journal of Wind Engineering / JBTA", "Evaluate wind-fairing and baffle modifications for suppressing vortex-induced vibrations in long-span cable bridges.", "Wind-tunnel sectional model testing measuring drag, lift, and flutter derivatives across wind angles.", "Modified edge fairings reduced aerodynamic drag coefficients by >22% and raised critical flutter wind speed."],
+                [2020, "Comparative Study of Aerodynamic Coefficients on Tall Structures Using Wind Tunnel Experiments and International Codes", "IOP Conf. Series: MSE", "Benchmark wind-tunnel pressure coefficients on irregular tall buildings against IS 875, ASCE 7, and Eurocode 1.", "Boundary-layer wind tunnel pressure-tap experiments compared with codal force provisions.", "Highlighted interference and corner-vortex suction peaks underestimated by simplified codal provisions."]
+              ])
+            },
+            {
+              id: "hits-daniel",
+              name: "Dr. C. Daniel",
+              designation: "Assistant Professor (SG)",
+              email: "danielc@hindustanuniv.ac.in",
+              subdomain: "SHM & Smart Structures",
+              totalPapers: 38, indexedJournals: 25,
+              research: "Self-Powered Magnetorheological (MR) Dampers, Smart Vibration Control, Buckling-Restrained Braced Frames, Textile RC",
+              papers: makePapers([
+                [2023, "Self-Powered Magnetorheological Damper System for Semi-Active Seismic Vibration Control of RC Frames", "Practice Periodical on Structural Design and Construction, ASCE", "Develop an energy-harvesting self-powered MR damper that operates during earthquake-induced power outages.", "Electromagnetic induction harvester integrated with MR damper tested under simulated seismic frame excitations.", "Eliminated external power dependency while achieving >38% reduction in peak inter-storey drift."],
+                [2021, "On the Seismic Performance Evaluation of a Recently Developed Nano-Fe3O4 Magnetorheological Damper", "Practice Periodical on Structural Design and Construction, ASCE", "Characterize dynamic force capacity and stability of a nano-Fe3O4 fluid-based MR damper.", "Dynamic actuator cyclic testing across varying magnetic currents, frequencies, and stroke amplitudes.", "Nano-Fe3O4 fluid improved sedimentation stability and delivered rapid controllable damping force modulation."],
+                [2020, "Effects of Creep on RC Frames Subjected to Cyclic Load Equipped with MR Dampers", "IntechOpen Book Chapter / Structures", "Examine long-term concrete creep effects on seismic response of MR-damper-controlled RC frames.", "Time-dependent creep modeling coupled with nonlinear dynamic earthquake analysis.", "MR dampers effectively compensated for creep-induced stiffness softening under subsequent seismic events."]
+              ])
+            }
+          ]
+        },
+        {
+          id: "sathyabama",
+          shortName: "Sathyabama",
+          name: "Sathyabama Institute of Science & Technology — SIST",
+          track: "Deemed / Private",
+          trackKey: "deemed",
+          location: "Jeppiaar Nagar (OMR), Chennai",
+          portals: [
+            { label: "Sathyabama Academic Research", url: "https://www.sathyabama.ac.in/research/academic-research" },
+            { label: "Sathyabama Research Announcements", url: "https://www.sathyabama.ac.in/research/announcements" },
+            { label: "Sathyabama Civil Supervisor List", url: "https://sist.sathyabama.ac.in/sist_supervisor/supervisorList.php?faculty=sobe" }
+          ],
+          examFellowship: "₹15,000/mo (University Fellowship, Max 3 yrs) + GATE/NET Written Test Exemption",
+          nonExamFellowship: "₹15,000/mo (University Research Fellowship for selected Full-Time scholars, Max 3 yrs)",
+          examY12: 15000, examY3: 15000, nonExamY12: 15000, nonExamY3: 15000, annualFee: 50000,
+          hasNonExam: true, highExam: false,
+          feeNote: "Annual tuition ~₹50,000/yr; App fee ₹2,000; live supervisor vacancy list published online.",
+          cycle: "Bi-annual (Jan & Jul); Jan 2027 opened Sep 30, 2026; Jul 2027 opens Mar 2027",
+          otherStreams: { btcm: 2, gt: 2, env: 2, hwre: 1, tr: 2, gis: 1 },
+          staff: [
+            {
+              id: "sist-padmapriya",
+              name: "Dr. R. Padmapriya",
+              designation: "Associate Professor & HoD (Ref: 61043 | Guideship Vacancy: 5)",
+              email: "padmapriya.civil@sathyabama.ac.in",
+              subdomain: "Steel & Composites",
+              totalPapers: 54, indexedJournals: 36,
+              research: "Cold-Formed Steel Structures, Earthquake Resistant Structures, Ferrock Geopolymer GFRP Beams, Steel Fibre SCC",
+              papers: makePapers([
+                [2024, "Flexural Behaviour of Ferrock Geopolymer Concrete Beams Reinforced with GFRP Bars", "Structures / Materials Today", "Investigate flexural strength and crack behavior of carbon-negative Ferrock geopolymer concrete beams reinforced with GFRP bars.", "Four-point flexural testing paired with analytical moment-curvature modeling.", "Ferrock-geopolymer GFRP beams achieved high corrosion resistance and reliable flexural capacity."],
+                [2023, "Analytical (ABAQUS) and Experimental Study on Flexural Behaviour of Steel Fibre Self-Compacting Concrete with Recycled Aggregates", "Journal of Building Engineering", "Compare experimental and ABAQUS FE flexural response of recycled-aggregate SCC beams reinforced with steel fibers.", "Laboratory flexural beam tests validated with 3D concrete damage plasticity FE simulations.", "Steel fibers compensated for recycled aggregate stiffness loss, closely matching ABAQUS load-deflection curves."],
+                [2021, "Buckling Resistance of Cold-Formed Steel Built-Up Columns Under Axial and Eccentric Compression", "International Journal of Civil Engineering and Technology", "Evaluate local and global buckling capacities of cold-formed steel built-up columns under concentric and eccentric loads.", "Experimental column testing and parametric FE analysis across varied screw-fastener spacings.", "Closer fastener spacing effectively prevented individual-chord buckling and raised ultimate axial capacity."]
+              ])
+            },
+            {
+              id: "sist-nirmala",
+              name: "Dr. R. Nirmala",
+              designation: "Associate Professor (Ref: 61047 | Guideship Vacancy: 5)",
+              email: "nirmala.civil@sathyabama.ac.in",
+              subdomain: "Earthquake & Seismic",
+              totalPapers: 42, indexedJournals: 28,
+              research: "Structure-Soil Interaction, Buried Structural Pipes, Seismic Frame-Foundation Behaviour, Pavement-Structure Mechanics",
+              papers: makePapers([
+                [2023, "Dynamic Soil-Structure Interaction of Multi-Storey RC Framed Buildings on Coastal Layered Soils", "Journal of Structural Engineering", "Assess seismic base shear and storey drift amplification of RC frames founded on layered coastal soils.", "3D soil-structure finite element time-history simulations across soft-to-medium clay profiles.", "Demonstrated that ignoring coastal layered SSI underestimates fundamental period and lateral drift."],
+                [2021, "Numerical Parametric Investigation of Buried Structural Conduits Under Heavy Traffic Surcharge", "Advances in Engineering Research", "Analyze ring deflection and crown stresses in buried structural conduits under heavy axle surcharges.", "2D/3D plane-strain geotechnical-structural FE modeling varying burial depth and backfill compaction.", "Established minimum cover-depth and bedding-stiffness criteria to prevent ovalization failure."]
+              ])
+            }
+          ]
+        },
+        {
+          id: "crescent",
+          shortName: "Crescent",
+          name: "B.S. Abdur Rahman Crescent Institute of Science & Technology",
+          track: "Deemed / Private",
+          trackKey: "deemed",
+          location: "Vandalur (GST Road), Chennai",
+          portals: [
+            { label: "Crescent Ph.D. Admissions", url: "https://crescent.education/admission-to-ph-d/" },
+            { label: "Crescent Civil Faculty", url: "https://bsacist.crescent.education/university/schools/school-of-infrastructure/department-of-civil-engineering/faculty-info/faculty-members/" }
+          ],
+          examFellowship: "₹18,000–₹25,000/mo (Crescent Junior Research Fellowship / Industry Sponsored Fellowship)",
+          nonExamFellowship: "₹15,000–₹18,000/mo (Crescent Teaching/Research Fellowship for Full-Time Scholars; Sem Fee ₹25k)",
+          examY12: 20000, examY3: 22000, nonExamY12: 15000, nonExamY3: 18000, annualFee: 50000,
+          hasNonExam: true, highExam: false,
+          feeNote: "Tuition ₹25,000/sem (₹50k/yr for FT & PT); Application fee ₹1,000.",
+          cycle: "Bi-annual (Jan & Jul); Tuition ₹25,000/sem (FT & PT), App Fee ₹1,000",
+          otherStreams: { btcm: 2, gt: 2, env: 2, hwre: 2, tr: 1, gis: 1 },
+          staff: [
+            {
+              id: "cr-hajisheik",
+              name: "Dr. M. S. Haji Sheik Mohammed",
+              designation: "Professor & Dean, School of Infrastructure",
+              email: "dean.infrastructure@crescent.education",
+              subdomain: "Retrofitting & Concrete",
+              totalPapers: 68, indexedJournals: 47,
+              research: "Corrosion Protection & Cathodic Protection, Nano-Modified Anticorrosive Coatings, Repair & Rehabilitation, Ferrocement Panels",
+              papers: makePapers([
+                [2025, "Influence of Corrosion Inhibitor and Superplasticizer on Bond Strength Development Between Galvanized Rebar and Concrete", "Construction and Building Materials", "Evaluate chemical compatibility and rebar-concrete bond strength when pairing corrosion inhibitors with galvanized steel.", "Pull-out bond testing and electrochemical polarization measurements across inhibitor-superplasticizer combinations.", "Optimized inhibitor dosage preserved full bond strength while suppressing zinc-alkali hydrogen evolution."],
+                [2024, "Influence of Chloride Acceleration Methods on Electrochemical Behaviour of Superplasticiser Admixed Reinforced Cementitious Systems", "Journal of Structural Engineering, Madras", "Compare accelerated chloride corrosion test protocols on superplasticized RC specimens.", "Impressed-current, wet-dry ponding, and linear polarization resistance electrochemical monitoring.", "Identified realistic acceleration parameters that replicate natural marine corrosion morphology."],
+                [2022, "Durability and Microstructure Studies of Styrene Acrylate Co-Polymer Modified Ready-Mix Structural Concrete", "Journal of Structural Engineering, Madras", "Assess permeation and microstructural durability of polymer-modified ready-mix structural concrete.", "Water absorption, rapid chloride permeability, and SEM microstructural imaging.", "Polymer film formation bridged micro-pores, markedly reducing chloride ingress and shrinkage cracking."]
+              ])
+            },
+            {
+              id: "cr-revathy",
+              name: "Dr. J. Revathy",
+              designation: "Professor & Dean (Research)",
+              email: "revathyj@crescent.education",
+              subdomain: "Retrofitting & Concrete",
+              totalPapers: 76, indexedJournals: 53,
+              research: "FRP Strengthening of RC Structures, Composite Columns, High-Performance Fibre Concrete, Seismic Retrofitting",
+              papers: makePapers([
+                [2024, "Axial Confinement Behaviour of CFRP-Retrofitted Corrosion-Damaged RC Columns Under Sustained Loading", "Composite Structures", "Quantify axial load recovery of corrosion-damaged RC columns retrofitted with CFRP wraps under sustained service loads.", "Accelerated corrosion followed by CFRP wrapping and concentric/sustained axial compression testing.", "CFRP confinement restored lost axial strength and arrested further corrosion-induced cover spalling."],
+                [2022, "Flexural Ductility of Hybrid Steel-Polypropylene Fibre Reinforced Concrete Beams", "Structures", "Evaluate flexural ductility and crack-width control in RC beams incorporating hybrid steel and polypropylene fibers.", "Four-point bending tests measuring load-deflection, curvature ductility, and energy absorption.", "Hybrid fibers delayed concrete crushing and improved displacement ductility over mono-fiber controls."]
+              ])
+            },
+            {
+              id: "cr-gajalakshmi",
+              name: "Dr. P. Gajalakshmi",
+              designation: "Professor",
+              email: "gajalakshmi@crescent.education",
+              subdomain: "Steel & Composites",
+              totalPapers: 61, indexedJournals: 44,
+              research: "Concrete-Filled Steel Tubular (CFST) Columns, Seismic Behaviour of Composite Columns, Sustainable Aggregate Concrete",
+              papers: makePapers([
+                [2024, "Cyclic Hysteretic Response of Steel Fibre Reinforced Concrete-Filled Double-Skin Tubular Columns", "Journal of Constructional Steel Research", "Assess seismic hysteresis, energy dissipation, and local buckling of SFRC-filled double-skin tubular (CFDST) columns.", "Reversed cyclic lateral loading under constant axial compression on circular and square CFDST columns.", "SFRC infill delayed inward/outward steel tube buckling and produced plump, stable seismic hysteresis loops."],
+                [2022, "Damage Assessment of Concrete-Filled Steel Tube Columns Under In-Plane Lateral Impact Loading", "Thin-Walled Structures", "Investigate impact force-time history and residual deflection of CFST columns subjected to vehicular lateral impact.", "Drop-weight lateral impact tests paired with explicit nonlinear FE damage modeling.", "Higher steel-tube thickness and fiber-reinforced concrete cores significantly reduced mid-height impact indentation."]
+              ])
+            }
+          ]
+        }
+      ];
+
+      const CHECKLIST_ITEMS = [
+        "10th, 12th, UG (B.E./B.Tech) & PG (M.E./M.Tech) Consolidated Marksheets & Degree Certificates",
+        "Valid GATE / UGC-NET / CSIR-NET / SLET Scorecard (for exam exemption & higher stipend)",
+        "1–2 Page Research Proposal / Statement of Purpose (SOP)",
+        "Supervisor Consent Letter & AU Ref ID (mandatory 3–5 days before AU CFR closure)",
+        "Employer No Objection Certificate (NOC) — mandatory for Part-Time / External candidates",
+        "Service / Experience Certificate (confirming regular full-time employment)",
+        "Community / EWS / PwD Certificate (if claiming category relaxation)",
+        "Published Journal Papers, Conference Proceedings & Updated Academic CV",
+        "Passport-size Photographs & Government Photo ID (Aadhaar / PAN)",
+        "Online Application Fee Payment Receipt"
+      ];
+
+      /* =======================================================================
+         2. DERIVED FLAT STAFF LIST & STATE
+         ======================================================================= */
+      const ALL_STAFF = [];
+      INSTITUTES.forEach(function (inst) {
+        inst.staff.forEach(function (st) {
+          ALL_STAFF.push(Object.assign({}, st, {
+            collegeId: inst.id,
+            collegeName: inst.name,
+            collegeShort: inst.shortName,
+            collegeTrack: inst.track,
+            collegePortals: inst.portals,
+            collegeExamFellowship: inst.examFellowship,
+            collegeNonExamFellowship: inst.nonExamFellowship
+          }));
+        });
+      });
+
+      const STORAGE_KEY = "chennai_integrated_phd_checklist_v2";
+      let dirSearch = "";
+      let dirFilter = "all";
+      let dirSubdomain = "all";
+      let dirCollapsed = false;
+      const quickDrawerOpenIds = new Set();
+
+      // Tab 1 (Structural Research Hub) state
+      let activeCollegeTab = "all"; // "all" or inst.id
+      let activeStaffId = "all"; // "all" or staff.id
+      let activeOtherStreamKey = null; // headcount-only pill inside college overview
+      let seqOrder = "newest"; // "newest" | "chronological"
+      let seqViewMode = "stepper"; // "stepper" | "timeline"
+      let seqIndex = 0;
+
+      // Tab 2 & Tab 3 state
+      let lbSort = "papers";
+      let fellowshipMode = "both";
+      let checkedSet = loadChecklist();
+
+      function loadChecklist() {
+        try {
+          const raw = window.localStorage.getItem(STORAGE_KEY);
+          if (raw) {
+            const arr = JSON.parse(raw);
+            if (Array.isArray(arr)) return new Set(arr);
+          }
+        } catch (e) {}
+        return new Set();
+      }
+
+      function saveChecklist() {
+        try {
+          window.localStorage.setItem(STORAGE_KEY, JSON.stringify(Array.from(checkedSet)));
+        } catch (e) {}
+      }
+
+      /* =======================================================================
+         3. UTILITIES & BULLETPROOF CLIPBOARD
+         ======================================================================= */
+      function esc(str) {
+        return String(str)
+          .replace(/&/g, "&amp;")
+          .replace(/</g, "&lt;")
+          .replace(/>/g, "&gt;")
+          .replace(/"/g, "&quot;")
+          .replace(/'/g, "&#39;");
+      }
+
+      function formatINR(num) {
+        const sign = num < 0 ? "-" : "";
+        const val = Math.abs(Math.round(num));
+        try {
+          return sign + "₹" + val.toLocaleString("en-IN");
+        } catch (e) {
+          return sign + "₹" + val;
+        }
+      }
+
+      let toastTimer = null;
+      function showToast(msg) {
+        const el = document.getElementById("toast");
+        if (!el) return;
+        el.textContent = msg;
+        el.classList.add("show");
+        if (toastTimer) clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () { el.classList.remove("show"); }, 2500);
+      }
+
+      function copyText(text, label) {
+        if (!text) return;
+        const msg = label ? "Copied " + label + "!" : "Copied to clipboard!";
+        const fallback = function () {
+          try {
+            const ta = document.createElement("textarea");
+            ta.value = text;
+            ta.setAttribute("readonly", "");
+            ta.style.position = "fixed";
+            ta.style.left = "-9999px";
+            document.body.appendChild(ta);
+            ta.select();
+            document.execCommand("copy");
+            document.body.removeChild(ta);
+            showToast(msg);
+          } catch (e) {
+            showToast("Copy ready: " + text.slice(0, 50));
+          }
+        };
+        if (navigator.clipboard && typeof navigator.clipboard.writeText === "function") {
+          navigator.clipboard.writeText(text).then(function () { showToast(msg); }, fallback);
+        } else {
+          fallback();
+        }
+      }
+
+      function getInstStats(inst) {
+        const papers = inst.staff.reduce(function (s, f) { return s + f.totalPapers; }, 0);
+        const journals = inst.staff.reduce(function (s, f) { return s + f.indexedJournals; }, 0);
+        const otherTotal = STREAM_KEYS.reduce(function (s, k) { return s + (inst.otherStreams[k.key] || 0); }, 0);
+        return { guides: inst.staff.length, papers: papers, journals: journals, otherTotal: otherTotal };
+      }
+
+      function getTrackBadgeClass(trackKey) {
+        if (trackKey === "national") return "badge-national";
+        if (trackKey === "aucfr") return "badge-aucfr";
+        return "badge-deemed";
+      }
+
+      /* =======================================================================
+         4. KPI STRIP & 11 COLLEGE DIRECTORY CARDS
+         ======================================================================= */
+      function renderKPIs() {
+        const totalPapers = ALL_STAFF.reduce(function (s, f) { return s + f.totalPapers; }, 0);
+        const totalJournals = ALL_STAFF.reduce(function (s, f) { return s + f.indexedJournals; }, 0);
+        const totalOther = INSTITUTES.reduce(function (s, inst) { return s + getInstStats(inst).otherTotal; }, 0);
+
+        document.getElementById("kpiInstitutes").textContent = INSTITUTES.length;
+        document.getElementById("kpiGuides").textContent = ALL_STAFF.length;
+        document.getElementById("kpiPapers").textContent = totalPapers.toLocaleString("en-IN");
+        document.getElementById("kpiJournals").textContent = totalJournals.toLocaleString("en-IN");
+        document.getElementById("kpiOtherStreams").textContent = totalOther;
+      }
+
+      function renderDirectoryCards() {
+        const grid = document.getElementById("collegeCardsGrid");
+        const counter = document.getElementById("directoryCounter");
+        const q = dirSearch.trim().toLowerCase();
+
+        const filtered = INSTITUTES.filter(function (inst) {
+          if (dirFilter === "national" && inst.trackKey !== "national") return false;
+          if (dirFilter === "aucfr" && inst.trackKey !== "aucfr") return false;
+          if (dirFilter === "deemed" && inst.trackKey !== "deemed") return false;
+          if (dirFilter === "non-exam" && !inst.hasNonExam) return false;
+          if (dirFilter === "high-exam" && !inst.highExam) return false;
+
+          if (dirSubdomain !== "all") {
+            const hasSub = inst.staff.some(function (st) { return st.subdomain === dirSubdomain; });
+            if (!hasSub) return false;
+          }
+
+          if (!q) return true;
+          const hay = [
+            inst.name, inst.location, inst.track, inst.examFellowship, inst.nonExamFellowship, inst.cycle,
+            inst.staff.map(function (st) {
+              return st.name + " " + st.subdomain + " " + st.research + " " + st.papers.map(function (p) { return p.title; }).join(" ");
+            }).join(" ")
+          ].join(" ").toLowerCase();
+          return hay.includes(q);
+        });
+
+        counter.textContent = "Showing " + filtered.length + " of " + INSTITUTES.length + " Chennai institutions";
+
+        if (filtered.length === 0) {
+          grid.innerHTML = '<div style="grid-column:1/-1; text-align:center; padding:28px; color:var(--slate-600);">No institutions matched your search or filters. <button type="button" class="btn btn-sm btn-indigo" data-reset-dir="true" style="margin-left:8px;">Reset Filters</button></div>';
+          return;
+        }
+
+        grid.innerHTML = filtered.map(function (inst) {
+          const st = getInstStats(inst);
+          const isQuickOpen = quickDrawerOpenIds.has(inst.id);
+          const portalsHtml = inst.portals.map(function (p) {
+            return (
+              '<div class="portal-row">' +
+                '<div class="portal-meta">' +
+                  '<div class="portal-lbl">' + esc(p.label) + "</div>" +
+                  '<div class="portal-url" title="' + esc(p.url) + '">' + esc(p.url) + "</div>" +
+                "</div>" +
+                '<div style="display:flex; gap:5px; flex-shrink:0;">' +
+                  '<a href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-indigo">Open</a>' +
+                  '<button type="button" class="btn btn-sm btn-outline" data-copy="' + esc(p.url) + '" data-copy-label="' + esc(p.label) + '">Copy</button>' +
+                "</div>" +
+              "</div>"
+            );
+          }).join("");
+
+          const quickStaffList = inst.staff.map(function (f) {
+            return '<div style="display:flex; justify-content:space-between; padding:4px 0; border-bottom:1px solid var(--slate-200);"><span><strong>' + esc(f.name) + '</strong> (' + esc(f.subdomain) + ')</span><button type="button" class="btn btn-sm btn-outline" data-open-staff="' + esc(f.id) + '" data-open-college="' + esc(inst.id) + '">Dossier &rarr;</button></div>';
+          }).join("");
+
+          const quickOtherBadges = STREAM_KEYS.map(function (sk) {
+            return '<span class="badge badge-amber" style="margin:2px;">' + sk.label + ": " + (inst.otherStreams[sk.key] || 0) + "</span>";
+          }).join("");
+
+          return (
+            '<article class="college-card">' +
+              '<div class="card-head">' +
+                "<div>" +
+                  '<h3 class="card-title">' + esc(inst.name) + "</h3>" +
+                  '<div class="card-loc">' + esc(inst.location) + "</div>" +
+                "</div>" +
+                '<span class="badge ' + getTrackBadgeClass(inst.trackKey) + '">' + esc(inst.track) + "</span>" +
+              "</div>" +
+
+              '<div style="font-size:11.5px; color:var(--slate-600); background:var(--slate-50); padding:6px 9px; border-radius:6px; border-left:3px solid var(--indigo-600);"><strong>Cycle:</strong> ' + esc(inst.cycle) + "</div>" +
+
+              '<div class="card-mini-stats">' +
+                '<div class="mini-stat indigo"><div class="mini-stat-val">' + st.guides + '</div><div class="mini-stat-lbl">Structural Guides</div></div>' +
+                '<div class="mini-stat"><div class="mini-stat-val">' + st.papers + '</div><div class="mini-stat-lbl">Total Papers</div></div>' +
+                '<div class="mini-stat"><div class="mini-stat-val" style="color:var(--emerald-700);">' + st.journals + '</div><div class="mini-stat-lbl">Indexed Journals</div></div>' +
+              "</div>" +
+
+              '<div class="fellowship-strip">' +
+                '<div class="f-box f-box-exam"><div class="f-box-label">Exam-Passed (GATE/NET)</div><div>' + esc(inst.examFellowship) + "</div></div>" +
+                '<div class="f-box f-box-nonexam"><div class="f-box-label">Not Exam-Passed</div><div>' + esc(inst.nonExamFellowship) + "</div></div>" +
+              "</div>" +
+
+              '<div class="portal-list">' + portalsHtml + "</div>" +
+
+              '<div class="card-actions">' +
+                '<button type="button" class="btn btn-indigo" data-open-college-tab="' + esc(inst.id) + '">Open Structural Research Tab &rarr;</button>' +
+                '<button type="button" class="btn btn-outline" data-toggle-quick="' + esc(inst.id) + '">' + (isQuickOpen ? "Hide Preview" : "Quick Preview Staff &amp; Other Streams") + "</button>" +
+              "</div>" +
+
+              '<div class="quick-drawer' + (isQuickOpen ? " open" : "") + '">' +
+                '<div style="font-weight:800; color:var(--indigo-700); margin-bottom:4px;">Structural Guides (' + st.guides + ")</div>" +
+                quickStaffList +
+                '<div style="font-weight:800; color:var(--amber-800); margin:8px 0 4px;">Other Civil Streams (Headcount Only — Total: ' + st.otherTotal + ")</div>" +
+                '<div>' + quickOtherBadges + "</div>" +
+              "</div>" +
+            "</article>"
+          );
+        }).join("");
+      }
+
+      /* =======================================================================
+         5. TAB 1: INTEGRATED STRUCTURAL RESEARCH HUB (COLLEGE & STAFF-WISE)
+         ======================================================================= */
+      function renderTab1StructuralHub() {
+        renderCollegeTabsRow();
+        renderCollegeOverviewStrip();
+        renderStaffTabsRow();
+        renderStaffDetailArea();
+      }
+
+      function renderCollegeTabsRow() {
+        const row = document.getElementById("collegeTabsRow");
+        const btns = [
+          '<button type="button" class="college-tab-btn' + (activeCollegeTab === "all" ? " active" : "") + '" data-select-college="all">' +
+            '<span>All 11 Colleges</span><span class="tab-count-chip">' + ALL_STAFF.length + "</span>" +
+          "</button>"
+        ];
+        INSTITUTES.forEach(function (inst) {
+          btns.push(
+            '<button type="button" class="college-tab-btn' + (activeCollegeTab === inst.id ? " active" : "") + '" data-select-college="' + esc(inst.id) + '">' +
+              "<span>" + esc(inst.shortName) + '</span><span class="tab-count-chip">' + inst.staff.length + "</span>" +
+            "</button>"
+          );
+        });
+        row.innerHTML = btns.join("");
+      }
+
+      function renderCollegeOverviewStrip() {
+        const box = document.getElementById("collegeOverviewStrip");
+        if (activeCollegeTab === "all") {
+          const totalPapers = ALL_STAFF.reduce(function (s, f) { return s + f.totalPapers; }, 0);
+          const totalJournals = ALL_STAFF.reduce(function (s, f) { return s + f.indexedJournals; }, 0);
+          const ratio = Math.round((totalJournals / totalPapers) * 100);
+          box.innerHTML =
+            '<div class="college-overview-strip">' +
+              '<div class="overview-top" style="margin-bottom:0;">' +
+                "<div>" +
+                  '<strong style="font-size:15px; color:var(--navy-900);">All 11 Chennai Institutions — Combined Structural Engineering Research Hub</strong>' +
+                  '<div style="font-size:12px; color:var(--slate-600);">Select any individual college tab above to inspect its matched portals, fellowships, and headcount-only non-structural streams.</div>' +
+                "</div>" +
+                '<div class="overview-kpis">' +
+                  '<div class="ov-kpi">Guides: <strong>' + ALL_STAFF.length + "</strong></div>" +
+                  '<div class="ov-kpi">Papers: <strong>' + totalPapers + "</strong></div>" +
+                  '<div class="ov-kpi">Journals: <strong style="color:var(--emerald-700);">' + totalJournals + " (" + ratio + "%)</strong></div>" +
+                "</div>" +
+              "</div>" +
+            "</div>";
+          return;
+        }
+
+        const inst = INSTITUTES.find(function (x) { return x.id === activeCollegeTab; });
+        if (!inst) return;
+        const st = getInstStats(inst);
+        const ratio = Math.round((st.journals / st.papers) * 100);
+
+        const portalsInline = inst.portals.map(function (p) {
+          return '<a href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-indigo">' + esc(p.label) + '</a> <button type="button" class="btn btn-sm btn-outline" data-copy="' + esc(p.url) + '" data-copy-label="' + esc(p.label) + '">Copy</button>';
+        }).join(" ");
+
+        const streamPills = STREAM_KEYS.map(function (sk) {
+          const cnt = inst.otherStreams[sk.key] || 0;
+          const isActive = activeOtherStreamKey === sk.key;
+          return '<button type="button" class="stream-pill' + (isActive ? " active" : "") + '" data-stream-pill="' + sk.key + '">' + sk.label + ": " + cnt + "</button>";
+        }).join("");
+
+        let streamDrawerHtml = "";
+        if (activeOtherStreamKey) {
+          const skObj = STREAM_KEYS.find(function (x) { return x.key === activeOtherStreamKey; });
+          const crossTotal = INSTITUTES.reduce(function (s, x) { return s + (x.otherStreams[activeOtherStreamKey] || 0); }, 0);
+          const rows = INSTITUTES.map(function (x) {
+            const c = x.otherStreams[activeOtherStreamKey] || 0;
+            return '<span style="display:inline-block; background:' + (x.id === inst.id ? "var(--amber-100)" : "var(--slate-100)") + '; padding:3px 8px; border-radius:6px; margin:2px; font-size:11.5px;"><strong>' + esc(x.shortName) + ":</strong> " + c + "</span>";
+          }).join("");
+
+          streamDrawerHtml =
+            '<div class="stream-headcount-drawer">' +
+              '<div style="display:flex; justify-content:space-between; align-items:center; gap:8px; margin-bottom:6px;">' +
+                '<strong style="font-size:12.5px; color:var(--amber-900);">' + esc(skObj.label) + " — Chennai Headcount Only (Total: " + crossTotal + " faculty across 11 colleges)</strong>" +
+                '<button type="button" class="btn btn-sm btn-outline" data-close-stream-pill="true">Close</button>' +
+              "</div>" +
+              '<div style="font-size:11.5px; color:var(--slate-600); margin-bottom:6px;">Non-structural faculty profiles are hidden to keep focus exclusively on Structural Engineering.</div>' +
+              "<div>" + rows + "</div>" +
+            "</div>";
+        }
+
+        box.innerHTML =
+          '<div class="college-overview-strip">' +
+            '<div class="overview-top">' +
+              "<div>" +
+                '<div style="display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:4px;">' +
+                  '<strong style="font-size:16px; color:var(--navy-900);">' + esc(inst.name) + "</strong>" +
+                  '<span class="badge ' + getTrackBadgeClass(inst.trackKey) + '">' + esc(inst.track) + "</span>" +
+                "</div>" +
+                '<div style="font-size:12px; color:var(--slate-600); margin-bottom:8px;">' + esc(inst.location) + " &bull; " + esc(inst.cycle) + "</div>" +
+                '<div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">' + portalsInline + "</div>" +
+              "</div>" +
+              '<div class="overview-kpis">' +
+                '<div class="ov-kpi">Guides: <strong>' + st.guides + "</strong></div>" +
+                '<div class="ov-kpi">Papers: <strong>' + st.papers + "</strong></div>" +
+                '<div class="ov-kpi">Journals: <strong style="color:var(--emerald-700);">' + st.journals + " (" + ratio + "%)</strong></div>" +
+              "</div>" +
+            "</div>" +
+            '<div class="fellowship-strip">' +
+              '<div class="f-box f-box-exam"><div class="f-box-label">Matched Exam-Passed Fellowship</div><div>' + esc(inst.examFellowship) + "</div></div>" +
+              '<div class="f-box f-box-nonexam"><div class="f-box-label">Matched Not Exam-Passed Fellowship</div><div>' + esc(inst.nonExamFellowship) + "</div></div>" +
+            "</div>" +
+            '<div class="other-streams-box">' +
+              '<div style="font-size:11.5px; font-weight:700; color:var(--amber-900);">Other Civil Streams at ' + esc(inst.shortName) + " (Headcount Only — Total: " + st.otherTotal + " | Click any stream to compare across Chennai):</div>" +
+              '<div class="stream-pills">' + streamPills + "</div>" +
+              streamDrawerHtml +
+            "</div>" +
+          "</div>";
+      }
+
+      function getActiveCollegeStaffList() {
+        if (activeCollegeTab === "all") return ALL_STAFF;
+        return ALL_STAFF.filter(function (f) { return f.collegeId === activeCollegeTab; });
+      }
+
+      function renderStaffTabsRow() {
+        const row = document.getElementById("staffTabsRow");
+        const list = getActiveCollegeStaffList();
+        const pills = [
+          '<button type="button" class="staff-pill-btn' + (activeStaffId === "all" ? " active" : "") + '" data-select-staff="all">' +
+            "All Structural Staff (" + list.length + ")" +
+          "</button>"
+        ];
+        list.forEach(function (st) {
+          pills.push(
+            '<button type="button" class="staff-pill-btn' + (activeStaffId === st.id ? " active" : "") + '" data-select-staff="' + esc(st.id) + '">' +
+              "<span>" + esc(st.name) + '</span><span class="tab-count-chip">' + st.totalPapers + "</span>" +
+            "</button>"
+          );
+        });
+        row.innerHTML = pills.join("");
+      }
+
+      function renderStaffDetailArea() {
+        const area = document.getElementById("staffDetailArea");
+        const list = getActiveCollegeStaffList();
+
+        // View A: All Staff Grid
+        if (activeStaffId === "all") {
+          area.innerHTML =
+            '<div class="staff-cards-grid">' +
+            list.map(function (st) {
+              const ratio = Math.round((st.indexedJournals / st.totalPapers) * 100);
+              const hasEmail = st.email && st.email.indexOf("@") !== -1;
+              return (
+                '<article class="staff-guide-card">' +
+                  '<div style="display:flex; justify-content:space-between; align-items:flex-start; gap:8px;">' +
+                    "<div>" +
+                      '<strong style="font-size:15px; color:var(--navy-900);">' + esc(st.name) + "</strong>" +
+                      '<div style="font-size:12px; color:var(--slate-600);">' + esc(st.designation) + "</div>" +
+                    "</div>" +
+                    '<span class="badge badge-aucfr">' + esc(st.collegeShort) + "</span>" +
+                  "</div>" +
+                  '<div style="display:flex; flex-wrap:wrap; gap:6px; align-items:center;">' +
+                    '<span class="badge badge-deemed">' + esc(st.subdomain) + "</span>" +
+                    (hasEmail
+                      ? '<span style="font-family:var(--font-mono); font-size:11px; color:var(--slate-600);">' + esc(st.email) + '</span> <button type="button" class="btn btn-sm btn-outline" data-copy="' + esc(st.email) + '" data-copy-label="Email">Copy Email</button>'
+                      : '<span style="font-size:11px; color:var(--slate-500);">' + esc(st.email) + "</span>") +
+                  "</div>" +
+                  '<div style="font-size:12px; color:var(--slate-700);"><strong>Research:</strong> ' + esc(st.research) + "</div>" +
+                  "<div>" +
+                    '<div style="display:flex; justify-content:space-between; font-size:11.5px; font-weight:700; margin-bottom:3px;">' +
+                      "<span>Indexed Journals: " + st.indexedJournals + " / " + st.totalPapers + " Papers</span>" +
+                      '<span style="color:var(--emerald-700);">' + ratio + "%</span>" +
+                    "</div>" +
+                    '<div class="ratio-track"><div class="ratio-fill" style="width:' + ratio + '%;"></div></div>' +
+                  "</div>" +
+                  '<div style="margin-top:auto;">' +
+                    '<button type="button" class="btn btn-indigo" style="width:100%;" data-select-staff="' + esc(st.id) + '">View Staff Profile &amp; Sequential Abstracts (' + st.papers.length + ") &rarr;</button>" +
+                  "</div>" +
+                "</article>"
+              );
+            }).join("") +
+            "</div>";
+          return;
+        }
+
+        // View B: Individual Staff Research Dossier + Sequential Abstract Viewer
+        const staff = ALL_STAFF.find(function (f) { return f.id === activeStaffId; }) || list[0];
+        if (!staff) return;
+
+        const ratio = Math.round((staff.indexedJournals / staff.totalPapers) * 100);
+        const confCount = staff.totalPapers - staff.indexedJournals;
+        const hasEmail = staff.email && staff.email.indexOf("@") !== -1;
+
+        const orderedPapers = staff.papers.slice().sort(function (a, b) {
+          return seqOrder === "newest" ? b.year - a.year : a.year - b.year;
+        });
+
+        if (seqIndex >= orderedPapers.length) seqIndex = 0;
+        if (seqIndex < 0) seqIndex = 0;
+
+        function buildPaperCard(paper, num) {
+          const cite = staff.name + " (" + paper.year + "). \"" + paper.title + ".\" " + paper.journal + ". Objective: " + paper.objective + " Methodology: " + paper.method + " Outcome: " + paper.outcome;
+          return (
+            '<article class="abstract-card">' +
+              '<div class="abs-badges">' +
+                '<span class="abs-step">#0' + num + "</span>" +
+                '<span class="abs-year">' + paper.year + "</span>" +
+                '<span class="abs-journal">' + esc(paper.journal) + "</span>" +
+              "</div>" +
+              '<h4 class="abs-title">' + esc(paper.title) + "</h4>" +
+              '<div class="abs-part"><div class="abs-part-lbl">1. Objective</div><div>' + esc(paper.objective) + "</div></div>" +
+              '<div class="abs-part method"><div class="abs-part-lbl">2. Methodology</div><div>' + esc(paper.method) + "</div></div>" +
+              '<div class="abs-part outcome"><div class="abs-part-lbl">3. Key Structural Outcome</div><div>' + esc(paper.outcome) + "</div></div>" +
+              '<button type="button" class="btn btn-sm btn-outline" data-copy="' + esc(cite) + '" data-copy-label="Citation & Abstract">Copy Citation &amp; Abstract</button>' +
+            "</article>"
+          );
+        }
+
+        let abstractsBody = "";
+        if (seqViewMode === "stepper") {
+          const curPaper = orderedPapers[seqIndex];
+          abstractsBody =
+            buildPaperCard(curPaper, seqIndex + 1) +
+            '<div style="display:flex; justify-content:space-between; align-items:center; gap:10px; margin-top:12px;">' +
+              '<button type="button" class="btn btn-outline" data-seq-nav="prev"' + (seqIndex === 0 ? " disabled" : "") + ">&larr; Previous Paper</button>" +
+              '<span style="font-size:12.5px; font-weight:700; color:var(--slate-600);">Paper ' + (seqIndex + 1) + " of " + orderedPapers.length + "</span>" +
+              '<button type="button" class="btn btn-indigo" data-seq-nav="next"' + (seqIndex === orderedPapers.length - 1 ? " disabled" : "") + ">Next Paper &rarr;</button>" +
+            "</div>";
+        } else {
+          abstractsBody =
+            '<div class="timeline-stack">' +
+              orderedPapers.map(function (p, i) { return buildPaperCard(p, i + 1); }).join("") +
+            "</div>";
+        }
+
+        area.innerHTML =
+          '<div class="dossier-grid">' +
+            '<div class="dossier-left">' +
+              '<div class="dossier-box">' +
+                '<div style="display:flex; justify-content:space-between; align-items:center; gap:6px; margin-bottom:6px;">' +
+                  '<span class="badge badge-aucfr">' + esc(staff.collegeName) + "</span>" +
+                  '<button type="button" class="btn btn-sm btn-outline" data-select-staff="all">&larr; All Staff</button>' +
+                "</div>" +
+                '<h3 style="margin:0 0 3px; font-size:18px; color:var(--navy-900);">' + esc(staff.name) + "</h3>" +
+                '<div style="font-size:12.5px; color:var(--slate-600); margin-bottom:8px;">' + esc(staff.designation) + "</div>" +
+                '<div style="margin-bottom:8px;"><span class="badge badge-deemed">' + esc(staff.subdomain) + "</span></div>" +
+                '<div style="font-size:12.5px; color:var(--slate-700); margin-bottom:10px;"><strong>Research Expertise:</strong> ' + esc(staff.research) + "</div>" +
+                (hasEmail
+                  ? '<div style="display:flex; align-items:center; justify-content:space-between; gap:6px; background:var(--white); border:1px solid var(--slate-200); padding:6px 9px; border-radius:6px; font-size:11.5px;">' +
+                      '<span style="font-family:var(--font-mono); overflow:hidden; text-overflow:ellipsis;">' + esc(staff.email) + "</span>" +
+                      '<button type="button" class="btn btn-sm btn-outline" data-copy="' + esc(staff.email) + '" data-copy-label="Email">Copy</button>' +
+                    "</div>"
+                  : '<div style="font-size:11.5px; color:var(--slate-500);">Contact: ' + esc(staff.email) + "</div>") +
+              "</div>" +
+
+              '<div class="dossier-box">' +
+                '<strong style="font-size:13px; color:var(--navy-900); display:block; margin-bottom:8px;">Statistical Publication Breakdown</strong>' +
+                '<div class="card-mini-stats" style="margin-bottom:10px;">' +
+                  '<div class="mini-stat"><div class="mini-stat-val">' + staff.totalPapers + '</div><div class="mini-stat-lbl">Total</div></div>' +
+                  '<div class="mini-stat indigo"><div class="mini-stat-val" style="color:var(--emerald-700);">' + staff.indexedJournals + '</div><div class="mini-stat-lbl">Journals</div></div>' +
+                  '<div class="mini-stat"><div class="mini-stat-val">' + confCount + '</div><div class="mini-stat-lbl">Conf/Other</div></div>' +
+                "</div>" +
+                '<div style="display:flex; justify-content:space-between; font-size:11.5px; font-weight:700; margin-bottom:4px;"><span>Journal-to-Total Ratio</span><span style="color:var(--emerald-700);">' + ratio + "%</span></div>" +
+                '<div class="ratio-track"><div class="ratio-fill" style="width:' + ratio + '%;"></div></div>' +
+              "</div>" +
+
+              '<div class="dossier-box">' +
+                '<strong style="font-size:13px; color:var(--navy-900); display:block; margin-bottom:6px;">Matched College Portal &amp; Fellowships</strong>' +
+                '<div style="font-size:11.5px; color:var(--emerald-800); background:var(--emerald-50); padding:7px 9px; border-radius:6px; margin-bottom:6px;"><strong>Exam-Passed:</strong> ' + esc(staff.collegeExamFellowship) + "</div>" +
+                '<div style="font-size:11.5px; color:var(--amber-900); background:var(--amber-50); padding:7px 9px; border-radius:6px; margin-bottom:8px;"><strong>Not Exam-Passed:</strong> ' + esc(staff.collegeNonExamFellowship) + "</div>" +
+                '<div style="display:flex; flex-wrap:wrap; gap:6px;">' +
+                  staff.collegePortals.map(function (p) {
+                    return '<a href="' + esc(p.url) + '" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-indigo">' + esc(p.label) + "</a>";
+                  }).join("") +
+                "</div>" +
+              "</div>" +
+            "</div>" +
+
+            '<div class="dossier-right">' +
+              '<div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; margin-bottom:10px;">' +
+                '<strong style="font-size:16px; color:var(--navy-900);">Sequential Research Abstract Viewer (' + orderedPapers.length + " Papers)</strong>" +
+              "</div>" +
+              '<div class="seq-controls">' +
+                '<div class="pill-group">' +
+                  '<button type="button" class="filter-pill' + (seqOrder === "newest" ? " active" : "") + '" data-seq-order="newest">Newest &rarr; Oldest</button>' +
+                  '<button type="button" class="filter-pill' + (seqOrder === "chronological" ? " active" : "") + '" data-seq-order="chronological">Chronological</button>' +
+                "</div>" +
+                '<div class="pill-group">' +
+                  '<button type="button" class="filter-pill' + (seqViewMode === "stepper" ? " active" : "") + '" data-seq-mode="stepper">Step-by-Step Reader</button>' +
+                  '<button type="button" class="filter-pill' + (seqViewMode === "timeline" ? " active" : "") + '" data-seq-mode="timeline">Full Timeline</button>' +
+                "</div>" +
+              "</div>" +
+              abstractsBody +
+            "</div>" +
+          "</div>";
+      }
+
+      /* =======================================================================
+         6. TAB 2: STATISTICAL REPORT & ANALYTICS
+         ======================================================================= */
+      function renderTab2Stats() {
+        // Institute-wise Bar Chart
+        const instRows = INSTITUTES.map(function (inst) {
+          const s = getInstStats(inst);
+          return { name: inst.shortName, guides: s.guides, papers: s.papers, journals: s.journals };
+        }).sort(function (a, b) { return b.papers - a.papers; });
+        const maxP = Math.max.apply(null, instRows.map(function (r) { return r.papers; }));
+
+        document.getElementById("instBarChart").innerHTML = instRows.map(function (r) {
+          const pPct = Math.round((r.papers / maxP) * 100);
+          const jPct = Math.round((r.journals / maxP) * 100);
+          const ratio = Math.round((r.journals / r.papers) * 100);
+          return (
+            "<div>" +
+              '<div class="bar-row-head"><span>' + esc(r.name) + " (" + r.guides + ' guides)</span><span>' + r.papers + " Papers / " + r.journals + " Journals (" + ratio + "%)</span></div>" +
+              '<div class="bar-track"><div class="bar-fill-indigo" style="width:' + pPct + '%;"></div></div>' +
+              '<div class="bar-track"><div class="bar-fill-emerald" style="width:' + jPct + '%;"></div></div>' +
+            "</div>"
+          );
+        }).join("");
+
+        // Sub-domain Bar Chart
+        const subMap = {};
+        ALL_STAFF.forEach(function (f) {
+          if (!subMap[f.subdomain]) subMap[f.subdomain] = { label: f.subdomain, guides: 0, papers: 0 };
+          subMap[f.subdomain].guides += 1;
+          subMap[f.subdomain].papers += f.totalPapers;
+        });
+        const subArr = Object.keys(subMap).map(function (k) { return subMap[k]; }).sort(function (a, b) { return b.papers - a.papers; });
+        const maxSub = Math.max.apply(null, subArr.map(function (x) { return x.papers; }));
+
+        document.getElementById("subdomainBarChart").innerHTML = subArr.map(function (s) {
+          const pct = Math.round((s.papers / maxSub) * 100);
+          return (
+            "<div>" +
+              '<div class="bar-row-head"><span>' + esc(s.label) + " (" + s.guides + " guides)</span><span>" + s.papers + " Papers</span></div>" +
+              '<div class="bar-track"><div class="bar-fill-amber" style="width:' + pct + '%;"></div></div>' +
+            "</div>"
+          );
+        }).join("");
+
+        // Sortable Master Leaderboard
+        const sorted = ALL_STAFF.slice().sort(function (a, b) {
+          if (lbSort === "journals") return b.indexedJournals - a.indexedJournals;
+          if (lbSort === "ratio") return (b.indexedJournals / b.totalPapers) - (a.indexedJournals / a.totalPapers);
+          if (lbSort === "college") return a.collegeShort.localeCompare(b.collegeShort) || b.totalPapers - a.totalPapers;
+          return b.totalPapers - a.totalPapers;
+        });
+
+        document.getElementById("leaderboardBody").innerHTML = sorted.map(function (f, i) {
+          const ratio = Math.round((f.indexedJournals / f.totalPapers) * 100);
+          return (
+            '<tr class="clickable-row" data-open-staff="' + esc(f.id) + '" data-open-college="' + esc(f.collegeId) + '">' +
+              "<td><strong>#" + (i + 1) + "</strong></td>" +
+              "<td><strong>" + esc(f.name) + "</strong></td>" +
+              "<td>" + esc(f.collegeShort) + "</td>" +
+              "<td>" + esc(f.subdomain) + "</td>" +
+              "<td><strong>" + f.totalPapers + "</strong></td>" +
+              '<td style="color:var(--emerald-700); font-weight:800;">' + f.indexedJournals + "</td>" +
+              "<td>" + ratio + "%</td>" +
+              '<td><button type="button" class="btn btn-sm btn-indigo" data-open-staff="' + esc(f.id) + '" data-open-college="' + esc(f.collegeId) + '">Abstracts &rarr;</button></td>' +
+            "</tr>"
+          );
+        }).join("");
+
+        // Other Civil Streams Matrix
+        const colTotals = { btcm: 0, gt: 0, env: 0, hwre: 0, tr: 0, gis: 0 };
+        let grandTotal = 0;
+        const mRows = INSTITUTES.map(function (inst) {
+          const os = inst.otherStreams;
+          const rowSum = STREAM_KEYS.reduce(function (s, k) {
+            colTotals[k.key] += os[k.key] || 0;
+            return s + (os[k.key] || 0);
+          }, 0);
+          grandTotal += rowSum;
+          return (
+            "<tr>" +
+              "<td><strong>" + esc(inst.shortName) + "</strong></td>" +
+              "<td>" + os.btcm + "</td><td>" + os.gt + "</td><td>" + os.env + "</td>" +
+              "<td>" + os.hwre + "</td><td>" + os.tr + "</td><td>" + os.gis + "</td>" +
+              "<td><strong>" + rowSum + "</strong></td>" +
+            "</tr>"
+          );
+        });
+        mRows.push(
+          '<tr style="background:var(--amber-100); font-weight:800;">' +
+            "<td>Total (11 Colleges)</td>" +
+            "<td>" + colTotals.btcm + "</td><td>" + colTotals.gt + "</td><td>" + colTotals.env + "</td>" +
+            "<td>" + colTotals.hwre + "</td><td>" + colTotals.tr + "</td><td>" + colTotals.gis + "</td>" +
+            "<td>" + grandTotal + "</td>" +
+          "</tr>"
+        );
+        document.getElementById("otherStreamsMatrixBody").innerHTML = mRows.join("");
+      }
+
+      /* =======================================================================
+         7. TAB 3: FELLOWSHIPS & 3-YEAR ESTIMATOR
+         ======================================================================= */
+      function populateEstimatorSelect() {
+        const sel = document.getElementById("estCollege");
+        INSTITUTES.forEach(function (inst) {
+          const opt = document.createElement("option");
+          opt.value = inst.id;
+          opt.textContent = inst.name;
+          sel.appendChild(opt);
+        });
+      }
+
+      function updateEstimator() {
+        const id = document.getElementById("estCollege").value;
+        const status = document.getElementById("estStatus").value;
+        const inst = INSTITUTES.find(function (x) { return x.id === id; }) || INSTITUTES[0];
+
+        const y12 = status === "exam" ? inst.examY12 : inst.nonExamY12;
+        const y3 = status === "exam" ? inst.examY3 : inst.nonExamY3;
+        const gross36 = (y12 * 24) + (y3 * 12);
+        const tuition36 = inst.annualFee * 3;
+        const net = gross36 - tuition36;
+        const netClass = net < 0 ? "neg" : (net === 0 ? "neu" : "");
+
+        document.getElementById("estimatorOutput").innerHTML =
+          '<div><div style="font-size:11px; font-weight:700; color:var(--slate-500); text-transform:uppercase;">36-Month Gross Stipend</div><div class="est-val">' + formatINR(gross36) + "</div></div>" +
+          '<div><div style="font-size:11px; font-weight:700; color:var(--slate-500); text-transform:uppercase;">3-Year Est. Tuition Fee</div><div class="est-val neu">' + formatINR(tuition36) + "</div></div>" +
+          '<div><div style="font-size:11px; font-weight:700; color:var(--slate-500); text-transform:uppercase;">Net 3-Year Balance</div><div class="est-val ' + netClass + '">' + (net > 0 ? "+" : "") + formatINR(net) + "</div></div>";
+      }
+
+      function renderFellowshipMatrix() {
+        const showExam = fellowshipMode === "both" || fellowshipMode === "exam";
+        const showNonExam = fellowshipMode === "both" || fellowshipMode === "non-exam";
+        document.getElementById("thExam").classList.toggle("col-hidden", !showExam);
+        document.getElementById("thNonExam").classList.toggle("col-hidden", !showNonExam);
+
+        document.getElementById("fellowshipMatrixBody").innerHTML = INSTITUTES.map(function (inst) {
+          return (
+            "<tr>" +
+              "<td><strong>" + esc(inst.name) + "</strong></td>" +
+              "<td><strong>" + formatINR(inst.annualFee) + "/yr</strong></td>" +
+              '<td style="background:var(--emerald-50); color:var(--emerald-800);"' + (showExam ? "" : ' class="col-hidden"') + ">" + esc(inst.examFellowship) + "</td>" +
+              '<td style="background:var(--amber-50); color:var(--amber-900);"' + (showNonExam ? "" : ' class="col-hidden"') + ">" + esc(inst.nonExamFellowship) + "</td>" +
+            "</tr>"
+          );
+        }).join("");
+      }
+
+      /* =======================================================================
+         8. TAB 5: FEES TABLE & INTERACTIVE CHECKLIST
+         ======================================================================= */
+      function renderFeesTable() {
+        document.getElementById("feesTableBody").innerHTML = INSTITUTES.map(function (inst) {
+          return (
+            "<tr>" +
+              "<td><strong>" + esc(inst.name) + "</strong></td>" +
+              '<td><span class="badge ' + getTrackBadgeClass(inst.trackKey) + '">' + esc(inst.track) + "</span></td>" +
+              "<td><strong>" + formatINR(inst.annualFee) + "/yr</strong></td>" +
+              "<td>" + esc(inst.feeNote) + "</td>" +
+            "</tr>"
+          );
+        }).join("");
+      }
+
+      function renderChecklist() {
+        document.getElementById("checklistGrid").innerHTML = CHECKLIST_ITEMS.map(function (lbl, idx) {
+          const checked = checkedSet.has(idx);
+          return (
+            '<label class="check-item' + (checked ? " checked" : "") + '">' +
+              '<input type="checkbox" data-check-idx="' + idx + '"' + (checked ? " checked" : "") + " />" +
+              "<span>" + esc(lbl) + "</span>" +
+            "</label>"
+          );
+        }).join("");
+        const pct = Math.round((checkedSet.size / CHECKLIST_ITEMS.length) * 100);
+        document.getElementById("checklistProgressText").textContent = checkedSet.size + " / " + CHECKLIST_ITEMS.length + " completed (" + pct + "%)";
+        document.getElementById("checklistProgressBar").style.width = pct + "%";
+      }
+
+      /* =======================================================================
+         9. TAB SWITCHING & DELEGATED EVENT LISTENERS
+         ======================================================================= */
+      function activateMainTab(tabId) {
+        document.querySelectorAll(".main-tab-btn").forEach(function (b) {
+          const active = b.getAttribute("data-main-tab") === tabId;
+          b.classList.toggle("active", active);
+          b.setAttribute("aria-selected", active ? "true" : "false");
+        });
+        document.querySelectorAll(".tab-panel").forEach(function (p) {
+          p.classList.toggle("active", p.id === tabId);
+        });
+      }
+
+      function jumpToCollegeInTab1(collegeId, staffId) {
+        activeCollegeTab = collegeId || "all";
+        activeStaffId = staffId || "all";
+        activeOtherStreamKey = null;
+        seqIndex = 0;
+        activateMainTab("tab-structural");
+        renderTab1StructuralHub();
+        const ws = document.getElementById("workspace-section");
+        if (ws) ws.scrollIntoView({ behavior: "smooth", block: "start" });
+      }
+
+      document.addEventListener("DOMContentLoaded", function () {
+        renderKPIs();
+        renderDirectoryCards();
+        renderTab1StructuralHub();
+        renderTab2Stats();
+        populateEstimatorSelect();
+        updateEstimator();
+        renderFellowshipMatrix();
+        renderFeesTable();
+        renderChecklist();
+
+        // Delegated Click Listener (Zero inline onclick)
+        document.addEventListener("click", function (e) {
+          const copyBtn = e.target.closest("[data-copy]");
+          if (copyBtn) {
+            e.stopPropagation();
+            copyText(copyBtn.getAttribute("data-copy"), copyBtn.getAttribute("data-copy-label"));
+            return;
+          }
+
+          const openStaffBtn = e.target.closest("[data-open-staff]");
+          if (openStaffBtn) {
+            jumpToCollegeInTab1(openStaffBtn.getAttribute("data-open-college"), openStaffBtn.getAttribute("data-open-staff"));
+            return;
+          }
+
+          const openColTabBtn = e.target.closest("[data-open-college-tab]");
+          if (openColTabBtn) {
+            jumpToCollegeInTab1(openColTabBtn.getAttribute("data-open-college-tab"), "all");
+            return;
+          }
+
+          const toggleQuick = e.target.closest("[data-toggle-quick]");
+          if (toggleQuick) {
+            const id = toggleQuick.getAttribute("data-toggle-quick");
+            if (quickDrawerOpenIds.has(id)) quickDrawerOpenIds.delete(id);
+            else quickDrawerOpenIds.add(id);
+            renderDirectoryCards();
+            return;
+          }
+
+          const filterPill = e.target.closest("[data-filter]");
+          if (filterPill) {
+            dirFilter = filterPill.getAttribute("data-filter");
+            document.querySelectorAll("[data-filter]").forEach(function (b) { b.classList.toggle("active", b === filterPill); });
+            renderDirectoryCards();
+            return;
+          }
+
+          const mainTabBtn = e.target.closest("[data-main-tab]");
+          if (mainTabBtn) {
+            activateMainTab(mainTabBtn.getAttribute("data-main-tab"));
+            return;
+          }
+
+          const selectColBtn = e.target.closest("[data-select-college]");
+          if (selectColBtn) {
+            activeCollegeTab = selectColBtn.getAttribute("data-select-college");
+            activeStaffId = "all";
+            activeOtherStreamKey = null;
+            seqIndex = 0;
+            renderTab1StructuralHub();
+            return;
+          }
+
+          const selectStaffBtn = e.target.closest("[data-select-staff]");
+          if (selectStaffBtn) {
+            activeStaffId = selectStaffBtn.getAttribute("data-select-staff");
+            seqIndex = 0;
+            renderTab1StructuralHub();
+            return;
+          }
+
+          const streamPill = e.target.closest("[data-stream-pill]");
+          if (streamPill) {
+            const k = streamPill.getAttribute("data-stream-pill");
+            activeOtherStreamKey = activeOtherStreamKey === k ? null : k;
+            renderCollegeOverviewStrip();
+            return;
+          }
+
+          const closeStream = e.target.closest("[data-close-stream-pill]");
+          if (closeStream) {
+            activeOtherStreamKey = null;
+            renderCollegeOverviewStrip();
+            return;
+          }
+
+          const seqOrderBtn = e.target.closest("[data-seq-order]");
+          if (seqOrderBtn) {
+            seqOrder = seqOrderBtn.getAttribute("data-seq-order");
+            seqIndex = 0;
+            renderStaffDetailArea();
+            return;
+          }
+
+          const seqModeBtn = e.target.closest("[data-seq-mode]");
+          if (seqModeBtn) {
+            seqViewMode = seqModeBtn.getAttribute("data-seq-mode");
+            renderStaffDetailArea();
+            return;
+          }
+
+          const seqNavBtn = e.target.closest("[data-seq-nav]");
+          if (seqNavBtn) {
+            const dir = seqNavBtn.getAttribute("data-seq-nav");
+            if (dir === "prev" && seqIndex > 0) seqIndex--;
+            if (dir === "next") seqIndex++;
+            renderStaffDetailArea();
+            return;
+          }
+
+          const lbSortBtn = e.target.closest("[data-lb-sort]");
+          if (lbSortBtn) {
+            lbSort = lbSortBtn.getAttribute("data-lb-sort");
+            document.querySelectorAll("[data-lb-sort]").forEach(function (b) { b.classList.toggle("active", b === lbSortBtn); });
+            renderTab2Stats();
+            return;
+          }
+
+          const fmodeBtn = e.target.closest("[data-fmode]");
+          if (fmodeBtn) {
+            fellowshipMode = fmodeBtn.getAttribute("data-fmode");
+            document.querySelectorAll("[data-fmode]").forEach(function (b) { b.classList.toggle("active", b === fmodeBtn); });
+            renderFellowshipMatrix();
+            return;
+          }
+
+          const jumpBtn = e.target.closest("[data-jump]");
+          if (jumpBtn) {
+            const t = document.getElementById(jumpBtn.getAttribute("data-jump"));
+            if (t) t.scrollIntoView({ behavior: "smooth" });
+            return;
+          }
+
+          const jumpTabBtn = e.target.closest("[data-jump-tab]");
+          if (jumpTabBtn) {
+            activateMainTab(jumpTabBtn.getAttribute("data-jump-tab"));
+            document.getElementById("workspace-section").scrollIntoView({ behavior: "smooth" });
+            return;
+          }
+
+          const jumpOther = e.target.closest("[data-jump-other-matrix]");
+          if (jumpOther) {
+            activateMainTab("tab-stats");
+            document.getElementById("otherStreamsMatrixBox").scrollIntoView({ behavior: "smooth" });
+            return;
+          }
+
+          if (e.target.closest("[data-reset-dir]")) {
+            resetDirFilters();
+            return;
+          }
+        });
+
+        function resetDirFilters() {
+          dirSearch = "";
+          dirFilter = "all";
+          dirSubdomain = "all";
+          document.getElementById("mainSearch").value = "";
+          document.getElementById("subdomainFilter").value = "all";
+          document.querySelectorAll("[data-filter]").forEach(function (b) {
+            b.classList.toggle("active", b.getAttribute("data-filter") === "all");
+          });
+          renderDirectoryCards();
+        }
+
+        document.getElementById("mainSearch").addEventListener("input", function (e) {
+          dirSearch = e.target.value;
+          renderDirectoryCards();
+        });
+        document.getElementById("subdomainFilter").addEventListener("change", function (e) {
+          dirSubdomain = e.target.value;
+          renderDirectoryCards();
+        });
+        document.getElementById("resetFiltersBtn").addEventListener("click", resetDirFilters);
+
+        document.getElementById("toggleDirectoryBtn").addEventListener("click", function () {
+          dirCollapsed = !dirCollapsed;
+          document.getElementById("collegeCardsGrid").classList.toggle("collapsed", dirCollapsed);
+          this.textContent = dirCollapsed ? "Expand Directory (11)" : "Collapse Directory";
+        });
+
+        document.getElementById("estCollege").addEventListener("change", updateEstimator);
+        document.getElementById("estStatus").addEventListener("change", updateEstimator);
+
+        document.getElementById("checklistGrid").addEventListener("change", function (e) {
+          const cb = e.target.closest("[data-check-idx]");
+          if (!cb) return;
+          const idx = parseInt(cb.getAttribute("data-check-idx"), 10);
+          if (cb.checked) checkedSet.add(idx);
+          else checkedSet.delete(idx);
+          saveChecklist();
+          renderChecklist();
+        });
+
+        document.getElementById("resetChecklistBtn").addEventListener("click", function () {
+          checkedSet.clear();
+          saveChecklist();
+          renderChecklist();
+          showToast("Document checklist reset.");
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
